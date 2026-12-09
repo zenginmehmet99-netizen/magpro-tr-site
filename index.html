@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MagPro Tech | V4 3D/4D Jeofizik Yeraltı Görüntüleme & Kurulum Merkezi</title>
+  <title>MagPro Tech | V4 3D/4D Jeofizik Yeraltı Görüntüleme &amp; Kurulum Merkezi</title>
   <meta name="description" content="MagPro Scan & Map (Android) ve MagPro PC V4 3D/4D Jeofizik Manyetik Anomali, Uydu DEM ve GPR B-Scan Görüntüleme Yazılımları Resmi Kurulum ve Lisans Merkezi." />
   <style>
     :root {
@@ -104,7 +104,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 20px;
+      gap: 18px;
     }
 
     .nav-links a {
@@ -315,6 +315,12 @@
       margin-bottom: 10px;
     }
 
+    .badge-red {
+      background: rgba(239, 68, 68, 0.12);
+      border-color: rgba(239, 68, 68, 0.45);
+      color: #FCA5A5;
+    }
+
     .section-head h2 {
       font-size: 25px;
       font-weight: 800;
@@ -435,6 +441,12 @@
       font-size: 13.5px;
       color: var(--text-light);
       line-height: 1.6;
+    }
+
+    .inline-terms-link {
+      color: var(--cyan);
+      font-weight: 700;
+      text-decoration: underline;
     }
 
     .download-center-box {
@@ -890,6 +902,54 @@
       font-size: 14px;
     }
 
+    /* ================= LICENSE TERMS & BROADCAST POLICY ================= */
+    .terms-panel {
+      background: var(--bg-card);
+      border: 1.5px solid rgba(239, 68, 68, 0.55);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: 0 8px 28px rgba(239, 68, 68, 0.08);
+    }
+
+    .terms-clause {
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      border-inline-start: 4px solid var(--red);
+      border-radius: 10px;
+      padding: 18px;
+    }
+
+    .terms-clause h3 {
+      font-size: 16px;
+      color: #FCA5A5;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .terms-clause p {
+      font-size: 13.8px;
+      color: var(--text-light);
+      line-height: 1.65;
+    }
+
+    .terms-clause strong {
+      color: #FFFFFF;
+    }
+
+    .terms-accept-bar {
+      margin-top: 16px;
+      padding: 13px 16px;
+      background: rgba(239, 68, 68, 0.10);
+      border: 1px solid rgba(239, 68, 68, 0.35);
+      border-radius: 10px;
+      font-size: 13px;
+      color: #FDE2E2;
+      text-align: center;
+      font-weight: 600;
+    }
+
     /* ================= FOOTER & FLOATING WHATSAPP ================= */
     footer {
       border-top: 1px solid var(--border);
@@ -941,7 +1001,7 @@
     }
 
     /* ================= RESPONSIVE ================= */
-    @media (max-width: 860px) {
+    @media (max-width: 960px) {
       .nav-links {
         display: none;
       }
@@ -1017,6 +1077,7 @@
         <a href="#features" data-i18n="nav_features">Özellikler &amp; V4</a>
         <a href="#manuals" data-i18n="nav_manuals">Kılavuzlar</a>
         <a href="#faq" data-i18n="nav_faq">SSS</a>
+        <a href="#terms" data-i18n="nav_terms">Lisans Şartları</a>
         <a href="#contact" data-i18n="nav_contact">İletişim</a>
       </nav>
 
@@ -1035,6 +1096,7 @@
       <a href="#features" onclick="toggleMobileMenu()" data-i18n="nav_features">Özellikler &amp; V4</a>
       <a href="#manuals" onclick="toggleMobileMenu()" data-i18n="nav_manuals">Kılavuzlar</a>
       <a href="#faq" onclick="toggleMobileMenu()" data-i18n="nav_faq">SSS</a>
+      <a href="#terms" onclick="toggleMobileMenu()" data-i18n="nav_terms">Lisans Şartları</a>
       <a href="#contact" onclick="toggleMobileMenu()" data-i18n="nav_contact">İletişim</a>
     </div>
   </header>
@@ -1197,7 +1259,7 @@
         <div class="warn-icon">📱</div>
         <div>
           <strong class="warn-title" data-i18n="eco_title">EKOSİSTEM, DONANIM VE İADE ŞARTLARI</strong>
-          <p data-i18n="eco_text"><em>MagPro Scan &amp; Map</em> Android mobil uygulaması Google Play Store üzerinden indirilir (PC lisansı alan kullanıcılarımıza mobil aktivasyon için hediye promosyon kodu e-posta ile gönderilmektedir). Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u></p>
+          <p data-i18n="eco_text"><em>MagPro Scan &amp; Map</em> Android mobil uygulaması Google Play Store üzerinden indirilir (PC lisansı alan kullanıcılarımıza mobil aktivasyon için hediye promosyon kodu e-posta ile gönderilmektedir). Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href="#terms" class="inline-terms-link">Resmi Lisans ve Yayın Kurallarına</a> tabidir.</p>
         </div>
       </div>
     </div>
@@ -1332,6 +1394,35 @@
     </div>
   </section>
 
+  <!-- LICENSE TERMS & PUBLIC BROADCAST POLICY -->
+  <section id="terms">
+    <div class="container">
+      <div class="section-head">
+        <span class="badge-tag badge-red" data-i18n="terms_badge">⚖️ RESMİ LİSANS PROTOKOLÜ</span>
+        <h2 data-i18n="terms_title">Kullanım Koşulları &amp; Kamuya Açık Yayın Yasağı</h2>
+        <p data-i18n="terms_sub">MagPro Mobil ve PC yazılım lisanslarının kullanım sınırları ve iptal protokolü.</p>
+      </div>
+
+      <div class="terms-panel">
+        <div class="grid-2">
+          <div class="terms-clause">
+            <h3 data-i18n="terms_h1">🚫 Bireysel Kullanım ve Yayın / Menfaat Yasağı</h3>
+            <p data-i18n="terms_p1">MagPro yazılım lisansları (Mobil ve PC) yalnızca <strong>bireysel ve yetkili saha analizleri</strong> için verilir. Yazılımın, çıktılarının, 3D/4D görsellerinin veya uydu/koordinat ekranlarının; <strong>TikTok, YouTube, Instagram, Facebook ve benzeri kamuya açık platformlarda</strong> canlı yayın, hediye toplama, bağış, ücretli uzaktan koordinat bakımı veya herhangi bir maddi/kişisel çıkar ve menfaat sağlamak amacıyla kullanılması kesinlikle yasaktır. Yazılımı kendi ürünü gibi tanıtmak veya yetkisiz temsil etmek de aynı kapsamda ihlal sayılır.</p>
+          </div>
+
+          <div class="terms-clause">
+            <h3 data-i18n="terms_h2">⚖️ Ön Bildirimsiz ve İadesiz Tek Taraflı İptal</h3>
+            <p data-i18n="terms_p2">Yukarıda belirtilen izinsiz kamuya açık yayın, çıkar/menfaat temini, marka istismarı veya yetkisiz lisans paylaşımı tespit edildiğinde; geliştirici (<strong>MagPro Tech</strong>), <strong>herhangi bir ön bildirimde bulunmaksızın ve ücret iadesi yapmaksızın</strong> ilgili mobil ve/veya PC lisansını tek taraflı olarak askıya alma veya kalıcı olarak iptal etme hakkını saklı tutar. Yalnızca yazılı onay alınmış resmi tanıtım iş birlikleri bu kapsam dışındadır.</p>
+          </div>
+        </div>
+
+        <div class="terms-accept-bar" data-i18n="terms_accept_note">
+          🔒 MagPro Mobil veya PC yazılımını kuran, satın alan veya aktive eden her kullanıcı bu lisans ve yayın kurallarını peşinen kabul etmiş sayılır.
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- FOOTER -->
   <footer id="contact">
     <div class="container">
@@ -1340,6 +1431,7 @@
         <a href="https://apps.microsoft.com/detail/9P4DCMZ2SN7L" target="_blank">Microsoft Store</a>
         <a href="https://play.google.com/store/apps/details?id=com.magpro.scanmap" target="_blank">Google Play</a>
         <a href="https://www.youtube.com/@MagProSystems" target="_blank">YouTube (@MagProSystems)</a>
+        <a href="#terms" data-i18n="nav_terms">Lisans Şartları</a>
         <a href="mailto:magproscanmap@gmail.com">magproscanmap@gmail.com</a>
       </div>
       <p>© 2026 MagPro Tech • All Rights Reserved.</p>
@@ -1358,6 +1450,7 @@
         nav_features: "Özellikler & V4",
         nav_manuals: "Kılavuzlar",
         nav_faq: "SSS",
+        nav_terms: "Lisans Şartları",
         nav_contact: "İletişim",
         hero_badge: "Resmi Sürüm V4.0.35 • Doğrulanmış & Güvenli",
         hero_title: "MagPro <span>V4</span> 3D/4D Jeofizik Görüntüleme Ekosistemi",
@@ -1406,7 +1499,7 @@
         pro_btn_sub: "3D UYDU DEM + AI ANALİZ (SHOPIER)",
         card_no_refund: "🔒 Dijital Lisans: İade ve Değişim Yoktur",
         eco_title: "EKOSİSTEM, DONANIM VE İADE ŞARTLARI",
-        eco_text: "<em>MagPro Scan & Map</em> Android mobil uygulaması Google Play Store üzerinden indirilir (PC lisansı alan kullanıcılarımıza mobil aktivasyon için hediye promosyon kodu e-posta ile gönderilmektedir). Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u>",
+        eco_text: "<em>MagPro Scan & Map</em> Android mobil uygulaması Google Play Store üzerinden indirilir (PC lisansı alan kullanıcılarımıza mobil aktivasyon için hediye promosyon kodu e-posta ile gönderilmektedir). Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href='#terms' class='inline-terms-link'>Resmi Lisans ve Yayın Kurallarına</a> tabidir.",
         feat_badge: "MOBİL + MASAÜSTÜ ENTEGRASYON",
         feat_title: "MagPro V4 Sistem Modülleri",
         feat_desc: "Sahada telefonla veri toplayın, bilgisayarda 3D/4D ve uydu topografya motorlarıyla derinlemesine analiz edin.",
@@ -1449,13 +1542,22 @@
         faq_q3: "Manyetometre altın tespit edebilir mi?",
         faq_a3: "Manyetometre aktif sinyal gönderen klasik bir metal dedektörü değildir; toprağın doğal manyetik alan sapmalarını ölçer. Altın, gümüş ve bakır diamanyetik maddeler olduğu için doğrudan metal olarak tespit edilemez; ancak kapalı bir oda, mahzen veya ferromanyetik bir muhafaza içerisindeyse yapısal anomali üzerinden dolaylı olarak tespit edilebilir.",
         faq_q4: "PC lisans anahtarı nasıl üretilir, iade veya başka bilgisayara devir yapılır mı?",
-        faq_a4: "MagPro PC lisans anahtarları kurulum yaptığınız bilgisayarın 12 haneli Donanım Kimliğine (Hardware ID) özel olarak kalıcı şekilde üretilir. Bu nedenle satın almadan önce programı Microsoft Store üzerinden ücretsiz indirip kurmanız önerilir; anahtar teslim edildikten sonra ücret iadesi veya başka bilgisayara devir yapılmamaktadır."
+        faq_a4: "MagPro PC lisans anahtarları kurulum yaptığınız bilgisayarın 12 haneli Donanım Kimliğine (Hardware ID) özel olarak kalıcı şekilde üretilir. Bu nedenle satın almadan önce programı Microsoft Store üzerinden ücretsiz indirip kurmanız önerilir; anahtar teslim edildikten sonra ücret iadesi veya başka bilgisayara devir yapılmamaktadır.",
+        terms_badge: "⚖️ RESMİ LİSANS PROTOKOLÜ",
+        terms_title: "Kullanım Koşulları & Kamuya Açık Yayın Yasağı",
+        terms_sub: "MagPro Mobil ve PC yazılım lisanslarının kullanım sınırları ve iptal protokolü.",
+        terms_h1: "🚫 Bireysel Kullanım ve Yayın / Menfaat Yasağı",
+        terms_p1: "MagPro yazılım lisansları (Mobil ve PC) yalnızca <strong>bireysel ve yetkili saha analizleri</strong> için verilir. Yazılımın, çıktılarının, 3D/4D görsellerinin veya uydu/koordinat ekranlarının; <strong>TikTok, YouTube, Instagram, Facebook ve benzeri kamuya açık platformlarda</strong> canlı yayın, hediye toplama, bağış, ücretli uzaktan koordinat bakımı veya herhangi bir maddi/kişisel çıkar ve menfaat sağlamak amacıyla kullanılması kesinlikle yasaktır. Yazılımı kendi ürünü gibi tanıtmak veya yetkisiz temsil etmek de aynı kapsamda ihlal sayılır.",
+        terms_h2: "⚖️ Ön Bildirimsiz ve İadesiz Tek Taraflı İptal",
+        terms_p2: "Yukarıda belirtilen izinsiz kamuya açık yayın, çıkar/menfaat temini, marka istismarı veya yetkisiz lisans paylaşımı tespit edildiğinde; geliştirici (<strong>MagPro Tech</strong>), <strong>herhangi bir ön bildirimde bulunmaksızın ve ücret iadesi yapmaksızın</strong> ilgili mobil ve/veya PC lisansını tek taraflı olarak askıya alma veya kalıcı olarak iptal etme hakkını saklı tutar. Yalnızca yazılı onay alınmış resmi tanıtım iş birlikleri bu kapsam dışındadır.",
+        terms_accept_note: "🔒 MagPro Mobil veya PC yazılımını kuran, satın alan veya aktive eden her kullanıcı bu lisans ve yayın kurallarını peşinen kabul etmiş sayılır."
       },
       en: {
         nav_buy: "🛒 Download & Buy",
         nav_features: "Features & V4",
         nav_manuals: "Manuals",
         nav_faq: "FAQ",
+        nav_terms: "License Terms",
         nav_contact: "Contact",
         hero_badge: "Official Release V4.0.35 • Verified & Secure",
         hero_title: "MagPro <span>V4</span> 3D/4D Geophysical Imaging Ecosystem",
@@ -1504,7 +1606,7 @@
         pro_btn_sub: "SATELLITE DEM + AI ANALYSIS (SHOPIER)",
         card_no_refund: "🔒 Digital License: Strictly Non-Refundable",
         eco_title: "ECOSYSTEM, HARDWARE & REFUND TERMS",
-        eco_text: "<em>MagPro Scan & Map</em> Android app is available on Google Play Store (a complimentary promo code is emailed with your PC license purchase). Field scanning requires an Android device with a built-in <strong>Magnetometer (Compass) sensor</strong>. The Windows PC software updates seamlessly via Microsoft Store. <u>In accordance with digital goods regulations, instant-delivery hardware-bound software licenses are strictly non-refundable, non-returnable, and non-transferable to another PC.</u>",
+        eco_text: "<em>MagPro Scan & Map</em> Android app is available on Google Play Store (a complimentary promo code is emailed with your PC license purchase). Field scanning requires an Android device with a built-in <strong>Magnetometer (Compass) sensor</strong>. The Windows PC software updates seamlessly via Microsoft Store. <u>In accordance with digital goods regulations, instant-delivery hardware-bound software licenses are strictly non-refundable, non-returnable, and non-transferable to another PC.</u> All purchases and installations are subject to the <a href='#terms' class='inline-terms-link'>Official License & Broadcast Terms</a>.",
         feat_badge: "MOBILE + DESKTOP INTEGRATION",
         feat_title: "MagPro V4 System Modules",
         feat_desc: "Collect field data with your smartphone and run deep 3D/4D and satellite topography analysis on your Windows PC.",
@@ -1547,13 +1649,22 @@
         faq_q3: "Can a magnetometer detect gold?",
         faq_a3: "A magnetometer is not an active-signal metal detector; it passively measures natural magnetic field deviations. Gold, silver, and copper are diamagnetic and cannot be detected directly as bare metal, though they can be detected indirectly if housed inside an iron container or underground chamber.",
         faq_q4: "How are PC license keys generated, and are refunds or transfers available?",
-        faq_a4: "MagPro PC license keys are permanently bound to your computer's 12-digit Hardware ID. Please download and install the software for free from Microsoft Store before purchasing; once a key is issued, refunds or transfers to another PC are not possible."
+        faq_a4: "MagPro PC license keys are permanently bound to your computer's 12-digit Hardware ID. Please download and install the software for free from Microsoft Store before purchasing; once a key is issued, refunds or transfers to another PC are not possible.",
+        terms_badge: "⚖️ OFFICIAL LICENSE PROTOCOL",
+        terms_title: "Terms of Use & Public Broadcast Prohibition",
+        terms_sub: "Usage boundaries and revocation policy for MagPro Mobile and PC software licenses.",
+        terms_h1: "🚫 Individual Use & Public/Commercial Broadcast Ban",
+        terms_p1: "MagPro software licenses (Mobile and PC) are granted strictly for <strong>individual and authorized field analysis</strong>. Using the software, its outputs, 3D/4D visuals, or satellite/coordinate screens on <strong>TikTok, YouTube, Instagram, Facebook, or any public platform</strong> for live broadcasts, virtual gifts, donations, paid remote coordinate readings, or any financial/personal gain is strictly prohibited. Misrepresenting ownership of the software is likewise a violation.",
+        terms_h2: "⚖️ Unilateral Revocation Without Notice or Refund",
+        terms_p2: "Upon detection of any unauthorized public broadcast, commercial exploitation, brand misuse, or license sharing, the developer (<strong>MagPro Tech</strong>) reserves the right to unilaterally suspend or permanently revoke the associated mobile and/or PC license <strong>immediately, without prior notice and without refund</strong>. Only official promotional collaborations with prior written authorization are exempt.",
+        terms_accept_note: "🔒 By installing, purchasing, or activating MagPro Mobile or PC software, the user unconditionally agrees to these license and broadcast terms."
       },
       ar: {
         nav_buy: "🛒 التحميل والشراء",
         nav_features: "المميزات و V4",
         nav_manuals: "أدلة الاستخدام",
         nav_faq: "الأسئلة الشائعة",
+        nav_terms: "شروط الترخيص",
         nav_contact: "تواصل معنا",
         hero_badge: "الإصدار الرسمي V4.0.35 • موثق وآمن",
         hero_title: "نظام <span>MagPro V4</span> للتصوير الجيوفيزيائي ثلاثي ورباعي الأبعاد",
@@ -1584,110 +1695,4 @@
         std_sub: "تحليل احترافي ثلاثي الأبعاد لبيانات الحساسات",
         std_f1: "✅ بث مباشر للبيانات عبر Bluetooth LE و Wi-Fi",
         std_f2: "✅ خرائط حرارية 2D ورادار GPR B-Scan ونمذجة 3D Isosurface",
-        std_f3: "✅ فلترة متقدمة للإشارة وتقدير العمق",
-        std_f4: "✅ تقرير ميداني بالذكاء الاصطناعي وترخيص كمبيوتر مدى الحياة",
-        std_f5: "❌ وحدة التضاريس الفضائية ثلاثية الأبعاد 3D Satellite DEM",
-        std_f6: "❌ كشف الغرف المتعددة والمدافن عبر الأقمار الصناعية",
-        std_btn_main: "📦 شراء الباقة القياسية",
-        std_btn_sub: "تسليم فوري تلقائي عبر البريد الإلكتروني (SHOPIER)",
-        vip_ribbon: "الأكثر طلباً",
-        pro_tag: "النسخة الاحترافية PRO VIP",
-        pro_sub: "تضاريس الأقمار الصناعية 3D DEM + ذكاء اصطناعي للغرف المتعددة",
-        pro_f1: "✅ <strong>تشمل جميع مميزات الباقة القياسية بالكامل</strong>",
-        pro_f2: "✅ <strong>محطة الأقمار الصناعية 3D DEM والفحص المسبق للموقع (مفتوحة)</strong>",
-        pro_f3: "✅ <strong>تشخيص الغرف المتعددة والجدران الفاصلة بالذكاء الاصطناعي (مفتوحة)</strong>",
-        pro_f4: "✅ أولوية الدعم الفني وترخيص كمبيوتر مدى الحياة",
-        pro_f5: "✅ تسليم فوري تلقائي عبر البريد الإلكتروني على مدار الساعة (24/7)",
-        pro_btn_main: "🛰️ شراء باقة PRO VIP",
-        pro_btn_sub: "أقمار صناعية 3D DEM + تحليل AI (SHOPIER)",
-        card_no_refund: "🔒 ترخيص رقمي: غير قابل للاسترجاع أو النقل",
-        eco_title: "شروط النظام والأجهزة وسياسة الاسترجاع",
-        eco_text: "يتم تحميل تطبيق الأندرويد <em>MagPro Scan & Map</em> من متجر Google Play (ويتم إرسال كود تفعيل مجاني للتطبيق عبر البريد الإلكتروني عند شراء ترخيص الكمبيوتر). يتطلب المسح الميداني وجود <strong>حساس البوصلة المغناطيسية (Magnetometer)</strong> في هاتف الأندرويد. يتم تحديث برنامج الكمبيوتر تلقائياً عبر متجر مايكروسوفت. <u>وفقاً للوائح المنتجات الرقمية، فإن تراخيص البرمجيات المرتبطة برقم الجهاز غير قابلة للاسترجاع أو الإلغاء أو النقل إلى جهاز آخر.</u>",
-        feat_badge: "تكامل الهاتف والكمبيوتر",
-        feat_title: "وحدات نظام MagPro V4",
-        feat_desc: "اجمع البيانات ميدانياً بهاتفك وقم بتحليلها بعمق على الكمبيوتر عبر محركات 3D/4D والأقمار الصناعية.",
-        mob_title: "📱 تطبيق MagPro Scan & Map (أندرويد)",
-        mob_li1: "<strong>بدون أجهزة خارجية:</strong> يعتمد على حساس المغناطيسية المدمج في الهاتف (µT) بدقة عالية.",
-        mob_li2: "<strong>راسم الإشارة والبوصلة مجاناً:</strong> يمكنك اختبار استجابة حساس هاتفك مجاناً فور التحميل.",
-        mob_li3: "<strong>مسح متوازي ومتعرج + GPS:</strong> إنشاء خرائط حرارية 2D/3D مع تسجيل إحداثيات Google Earth.",
-        mob_li4: "<strong>بث مباشر عبر Bluetooth / Wi-Fi:</strong> نقل البيانات الميدانية لحظياً إلى برنامج الكمبيوتر.",
-        ar_note: "<strong>توافق شبكة الواقع المعزز (AR Photo-Grid):</strong> تعمل ميزة الشبكة عبر الكاميرا على هواتف أندرويد الداعمة لخدمة <strong>Google Play Services for AR (ARCore)</strong>. في حال عدم دعم هاتفك لـ ARCore، تستمر جميع الميزات الأساسية (المسح الشبكي القياسي، راسم الإشارة المباشر، والبث للكمبيوتر) بالعمل بكفاءة على جميع هواتف أندرويد.",
-        pc_title: "💻 برنامج MagPro PC V4 (ويندوز 10/11 64-Bit)",
-        pc_li1: "<strong>نمذجة 3D Isosurface ومقاطع 4D الحجمية:</strong> تصوير الغرف والسراديب والأنفاق والأهداف المعدنية بطبقات ثلاثية الأبعاد.",
-        pc_li2: "<strong>محطة الأقمار الصناعية والتضاريس 3D DEM (PRO):</strong> فحص المواقع بالإحداثيات قبل النزول للميدان مع تركيز 25 متر وذكاء اصطناعي لكشف الغرف.",
-        pc_li3: "<strong>رادار GPR B-Scan وملفات KML:</strong> استخراج مقاطع المسح ودمجها مباشرة على خرائط Google Earth.",
-        pc_li4: "<strong>تقرير تحليل بالذكاء الاصطناعي:</strong> تقدير العمق مع معايرة تمعدن التربة.",
-        pc_note: "<strong>هدية الباقات مدى الحياة:</strong> يحصل مشترو باقات MagPro PC مدى الحياة على <strong>كود تفعيل مجاني مدى الحياة</strong> لتطبيق الأندرويد عبر البريد الإلكتروني.",
-        cmp_badge: "مقارنة التقنيات",
-        cmp_title: "أجهزة الغراديومتر التقليدية مقابل MagPro V4",
-        cmp_h1: "المعيار / الميزة",
-        cmp_h2: "الأجهزة التقليدية",
-        cmp_h3: "نظام MagPro V4 (هاتف + كمبيوتر)",
-        cmp_r1_c1: "الأجهزة وسهولة الحمل",
-        cmp_r1_c2: "مجسات ثقيلة وأسلاك متشابكة وإجهاد ميداني.",
-        cmp_r1_c3: "بدون أي مجسات خارجية؛ سرعة وخفة تامة بهاتفك.",
-        cmp_r2_c1: "التكلفة والصيانة",
-        cmp_r2_c2: "عشرات الآلاف من الدولارات وجمارك ومخاطر أعطال.",
-        cmp_r2_c3: "ترخيص مدى الحياة لمرة واحدة بدون أي أعطال أجهزة.",
-        cmp_r3_c1: "العرض والتحليل",
-        cmp_r3_c2: "أرقام خام أو تدرجات لونية ثنائية الأبعاد بسيطة.",
-        cmp_r3_c3: "تصوير 3D Isosurface و4D ورادار GPR وبيانات الأقمار الصناعية.",
-        cmp_r4_c1: "البيانات الحية والتكامل",
-        cmp_r4_c2: "أنظمة مغلقة وتصدير محدود للبيانات.",
-        cmp_r4_c3: "بث مباشر BLE/Wi-Fi وشبكة AR وتصدير Google Earth KML.",
-        man_badge: "الوثائق والأدلة",
-        man_title: "أدلة الاستخدام (PDF)",
-        faq_title: "الأسئلة الشائعة",
-        faq_q1: "هل تعمل ميزة الشبكة بالواقع المعزز (AR Photo-Grid) على جميع الهواتف؟",
-        faq_a1: "تعمل وحدة AR على هواتف أندرويد التي تدعم خدمة Google Play Services for AR (ARCore). وإذا كان هاتفك لا يدعم ARCore، فإن المسح الشبكي القياسي وراسم الإشارة المباشر والخرائط الحرارية 2D/3D والبث للكمبيوتر تعمل بشكل طبيعي على جميع هواتف أندرويد.",
-        faq_q2: "ماذا يمثل اللون الأحمر والأزرق/التركواز على الخريطة؟",
-        faq_a2: "اللون الأحمر (شذوذ موجب) يدل على قيم مغناطيسية أعلى من التربة الطبيعية (معادن حديدية، أفران قديمة، فخار أو طوب محروق). اللون الأزرق/التركواز (شذوذ سالب) يدل على انخفاض الشدة المغناطيسية ويمثل الفراغات تحت الأرض مثل الغرف والسراديب والقبور والأنفاق أو الأحجار الجيرية والرخام.",
-        faq_q3: "هل يكشف جهاز الماغنتومتر الذهب؟",
-        faq_a3: "الماغنتومتر ليس جهاز كشف معادن تقليدي يرسل إشارات، بل يقيس التغيرات الطبيعية في المجال المغناطيسي للأرض. الذهب والفضة والنحاس مواد غير مغناطيسية فلا تُكشف مباشرة كمعدن خام، ولكن يمكن كشفها بشكل غير مباشر إذا كانت داخل صندوق حديدي أو ضمن غرفة أو فراغ تحت الأرض.",
-        faq_q4: "كيف يتم توليد ترخيص الكمبيوتر وهل يمكن استرجاعه أو نقله لجهاز آخر؟",
-        faq_a4: "يتم توليد مفتاح ترخيص MagPro PC بشكل دائم ومخصص لرقم الجهاز المكون من 12 خانة (Hardware ID). يرجى تحميل البرنامج مجاناً من متجر مايكروسوفت وتثبيته قبل الشراء، حيث لا يمكن استرجاع القيمة أو نقل الترخيص لجهاز آخر بعد إصدار المفتاح."
-      }
-    };
-
-    function setLanguage(lang) {
-      const dict = translations[lang] || translations.tr;
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (dict[key]) {
-          el.innerHTML = dict[key];
-        }
-      });
-
-      document.documentElement.lang = lang;
-      document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
-
-      ['tr', 'en', 'ar'].forEach(code => {
-        const btn = document.getElementById('btn-' + code);
-        if (btn) btn.classList.toggle('active', code === lang);
-      });
-
-      localStorage.setItem('magpro_v4_lang', lang);
-    }
-
-    function toggleMobileMenu() {
-      document.getElementById('mobileDrawer').classList.toggle('open');
-    }
-
-    document.addEventListener('DOMContentLoaded', () => {
-      const saved = localStorage.getItem('magpro_v4_lang');
-      if (saved && translations[saved]) {
-        setLanguage(saved);
-        return;
-      }
-      const browserLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
-      if (browserLang.startsWith('tr')) {
-        setLanguage('tr');
-      } else if (browserLang.startsWith('ar')) {
-        setLanguage('ar');
-      } else {
-        setLanguage('en');
-      }
-    });
-  </script>
-</body>
-</html>
+        std_f3: "✅ فلترة
