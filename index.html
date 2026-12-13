@@ -670,43 +670,14 @@
     .pricing-card h3 {
       font-size: 22px;
       color: #FFFFFF;
-      margin-bottom: 6px;
-    }
-
-    .price-row {
-      display: flex;
-      align-items: baseline;
-      gap: 8px;
-      margin: 12px 0 8px 0;
-      flex-wrap: wrap;
-    }
-
-    .price-main {
-      font-size: 30px;
-      font-weight: 900;
-      color: #FFFFFF;
-      letter-spacing: -0.5px;
-    }
-
-    .card-mobile .price-main {
-      color: #34D399;
-    }
-
-    .card-pro .price-main {
-      color: var(--cyan);
-    }
-
-    .price-period {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--text-muted);
+      margin-bottom: 8px;
     }
 
     .price-alt {
       font-size: 12.5px;
       color: var(--gold);
       font-weight: 700;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     .tier-desc {
@@ -1270,7 +1241,7 @@
 
       <!-- MONTHLY ONLY NOTICE -->
       <div class="monthly-banner" data-i18n="monthly_only_banner">
-        📅 <span>SADECE AYLIK ABONELİK MODELİ MEVCUTTUR:</span> Ömür boyu veya tek seferlik satış yapılmamaktadır. İhtiyacınız olan ay kadar kullanın.
+        📅 <span>SADECE AYLIK ABONELİK MODELİ MEVCUTTUR:</span> Ömür boyu veya tek seferlik satış yapılmamaktadır. Güncel ücretler Google Play Store ve Shopier sayfalarında görüntülenir.
       </div>
 
       <!-- 4. MONTHLY SUBSCRIPTION CARDS (ANDROID + PC PRO VIP) -->
@@ -1278,13 +1249,9 @@
         <!-- ANDROID MOBILE MONTHLY -->
         <div class="pricing-card card-mobile">
           <div>
-            <span class="tier-tag tag-mob" data-i18n="mob_plan_tag">ANDROID MOBİL • AYLIK</span>
+            <span class="tier-tag tag-mob" data-i18n="mob_plan_tag">ANDROID MOBİL • AYLIK (30 GÜN)</span>
             <h3>MAGPRO SCAN &amp; MAP</h3>
-            <div class="price-row">
-              <span class="price-main" data-i18n="mob_price_main">1.700 TL</span>
-              <span class="price-period" data-i18n="per_month">/ Ay (30 Gün)</span>
-            </div>
-            <div class="price-alt" data-i18n="mob_price_alt">🌍 Yurt Dışı / International: $33 / Month</div>
+            <div class="price-alt" data-i18n="mob_price_alt">📱 Güncel fiyat Google Play Store'da görüntülenir</div>
             <p class="tier-desc" data-i18n="mob_plan_sub">Telefonunuzla Profesyonel 3D/2D Saha Taraması</p>
             <ul class="pkg-features">
               <li data-i18n="mob_f1">✅ Canlı Şelale (GPR) &amp; 3D/2D Grid Saha Taraması</li>
@@ -1297,7 +1264,7 @@
           <div>
             <a href="https://play.google.com/store/apps/details?id=com.magpro.scanmap&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="buy-btn btn-mob-buy">
               <span class="b-main" data-i18n="mob_btn_main">📱 GOOGLE PLAY'DEN ABONE OL</span>
-              <span class="b-sub" data-i18n="mob_btn_sub">OTOMATİK AYLIK ABONELİK (1.700 TL / $33)</span>
+              <span class="b-sub" data-i18n="mob_btn_sub">GÜNCEL FİYATI GÖR &amp; ABONE OL (GOOGLE PLAY)</span>
             </a>
             <div class="no-refund-note" data-i18n="mob_card_note">🔒 Google Play Aboneliği: İstediğiniz Zaman İptal Edilebilir</div>
           </div>
@@ -1307,13 +1274,9 @@
         <div class="pricing-card card-pro">
           <div class="vip-ribbon" data-i18n="vip_ribbon">EN GÜÇLÜ PAKET • FULL PRO</div>
           <div>
-            <span class="tier-tag tag-pro" data-i18n="pro_tag">WINDOWS PC PRO VIP • AYLIK</span>
+            <span class="tier-tag tag-pro" data-i18n="pro_tag">WINDOWS PC PRO VIP • AYLIK (30 GÜN)</span>
             <h3>MAGPRO V4 PRO VIP</h3>
-            <div class="price-row">
-              <span class="price-main" data-i18n="pro_price_main">7.000 TL</span>
-              <span class="price-period" data-i18n="per_month">/ Ay (30 Gün)</span>
-            </div>
-            <div class="price-alt" data-i18n="pro_price_alt">🔄 Yenilemede Yeni Şifre Yok • Otomatik +30 Gün Uzatma</div>
+            <div class="price-alt" data-i18n="pro_price_alt">🔄 Yenilemede Yeni Şifre Yok • Güncel Fiyat Shopier'de</div>
             <p class="tier-desc" data-i18n="pro_sub">3D Uydu DEM + Yapay Zeka Çoklu Oda Analizi + Tüm PC Modülleri</p>
             <ul class="pkg-features">
               <li data-i18n="pro_f1">✅ <strong>3D Uydu DEM Topoğrafya &amp; Ön Arazi Etüdü (Açık)</strong></li>
@@ -1322,13 +1285,13 @@
               <li data-i18n="pro_f4">✅ 7/24 Otomatik Anında E-Posta Teslimatı &amp; Öncelikli Destek</li>
             </ul>
             <div class="gift-pill" data-i18n="pro_gift_pill">
-              🎁 <strong>İLK ALIMA ÖZEL HEDİYE:</strong> İlk kez PC PRO VIP alanlara <strong>1.700 TL ($33) değerindeki 1 Aylık Android Mobil Uygulama Kodu</strong> e-posta ile ücretsiz hediye edilir! <em>(Sonraki aylarda mobil abonelik Google Play üzerinden ayrı yönetilir.)</em>
+              🎁 <strong>İLK ALIMA ÖZEL HEDİYE:</strong> İlk kez PC PRO VIP alanlara <strong>1 Aylık Android Mobil Uygulama Kodu</strong> e-posta ile ücretsiz hediye edilir! <em>(Sonraki aylarda mobil abonelik Google Play üzerinden ayrı yönetilir.)</em>
             </div>
           </div>
           <div>
             <a href="https://www.shopier.com/MagPro_Tech/53018299" target="_blank" rel="noopener noreferrer" class="buy-btn btn-pro-buy">
-              <span class="b-main" data-i18n="pro_btn_main">🛰️ PRO VIP AYLIK AL / YENİLE (7.000 TL)</span>
-              <span class="b-sub" data-i18n="pro_btn_sub">30 GÜNLÜK TAM YETKİ • OTOMATİK TESLİMAT (SHOPIER)</span>
+              <span class="b-main" data-i18n="pro_btn_main">🛰️ PRO VIP AYLIK AL / YENİLE</span>
+              <span class="b-sub" data-i18n="pro_btn_sub">GÜNCEL FİYATI GÖR &amp; 30 GÜNLÜK OTOMATİK TESLİMAT (SHOPIER)</span>
             </a>
             <div class="no-refund-note" data-i18n="card_no_refund">🔒 Dijital Lisans: İade ve Başka Bilgisayara Devir Yoktur</div>
           </div>
@@ -1340,7 +1303,7 @@
         <div class="warn-icon">📱</div>
         <div>
           <strong class="warn-title" data-i18n="eco_title">EKOSİSTEM, DONANIM VE İADE ŞARTLARI</strong>
-          <p data-i18n="eco_text"><em>MagPro Scan &amp; Map</em> Android mobil uygulaması Google Play Store üzerinden aylık abonelikle (1.700 TL / $33) kullanılır. <strong>İlk kez PC PRO VIP aylık aboneliği alan kullanıcılarımıza 1 aylık mobil aktivasyon kodu e-posta ile ücretsiz hediye edilir</strong>; sonraki aylarda mobil abonelik Google Play üzerinden ayrı olarak devam ettirilir. Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href="#terms" class="inline-terms-link">Resmi Lisans ve Yayın Kurallarına</a> tabidir.</p>
+          <p data-i18n="eco_text"><em>MagPro Scan &amp; Map</em> Android mobil uygulaması Google Play Store üzerinden aylık abonelikle kullanılır. <strong>İlk kez PC PRO VIP aylık aboneliği alan kullanıcılarımıza 1 aylık mobil aktivasyon kodu e-posta ile ücretsiz hediye edilir</strong>; sonraki aylarda mobil abonelik Google Play üzerinden ayrı olarak devam ettirilir. Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href="#terms" class="inline-terms-link">Resmi Lisans ve Yayın Kurallarına</a> tabidir.</p>
         </div>
       </div>
     </div>
@@ -1558,11 +1521,9 @@
         st2_desc: "Program açılışındaki güvenlik ekranından 12 haneli Donanım Kimliğinizi kopyalayın.",
         st3_title: "Abone Olun & Otomatik Uzatın",
         st3_desc: "Sipariş notuna 12 haneli ID'nizi yazın. İlk alımda anahtarınız gelir; sonraki aylarda yeni şifre girmeden otomatik +30 gün uzar.",
-        monthly_only_banner: "📅 <span>SADECE AYLIK ABONELİK MODELİ MEVCUTTUR:</span> Ömür boyu veya tek seferlik satış yapılmamaktadır. İhtiyacınız olan ay kadar kullanın.",
-        mob_plan_tag: "ANDROID MOBİL • AYLIK",
-        mob_price_main: "1.700 TL",
-        per_month: "/ Ay (30 Gün)",
-        mob_price_alt: "🌍 Yurt Dışı / International: $33 / Month",
+        monthly_only_banner: "📅 <span>SADECE AYLIK ABONELİK MODELİ MEVCUTTUR:</span> Ömür boyu veya tek seferlik satış yapılmamaktadır. Güncel ücretler Google Play Store ve Shopier sayfalarında görüntülenir.",
+        mob_plan_tag: "ANDROID MOBİL • AYLIK (30 GÜN)",
+        mob_price_alt: "📱 Güncel fiyat Google Play Store'da görüntülenir",
         mob_plan_sub: "Telefonunuzla Profesyonel 3D/2D Saha Taraması",
         mob_f1: "✅ Canlı Şelale (GPR) & 3D/2D Grid Saha Taraması",
         mob_f2: "✅ ARCore Fotoğraf-Grid Modu & Hassas Zamanlı Logger",
@@ -1570,23 +1531,22 @@
         mob_f4: "✅ Gerçek Zamanlı Bluetooth LE & Wi-Fi PC Yayını",
         mob_f5: "✅ Google Play Store Üzerinden Kolay Aylık Yönetim",
         mob_btn_main: "📱 GOOGLE PLAY'DEN ABONE OL",
-        mob_btn_sub: "OTOMATİK AYLIK ABONELİK (1.700 TL / $33)",
+        mob_btn_sub: "GÜNCEL FİYATI GÖR & ABONE OL (GOOGLE PLAY)",
         mob_card_note: "🔒 Google Play Aboneliği: İstediğiniz Zaman İptal Edilebilir",
         vip_ribbon: "EN GÜÇLÜ PAKET • FULL PRO",
-        pro_tag: "WINDOWS PC PRO VIP • AYLIK",
-        pro_price_main: "7.000 TL",
-        pro_price_alt: "🔄 Yenilemede Yeni Şifre Yok • Otomatik +30 Gün Uzatma",
+        pro_tag: "WINDOWS PC PRO VIP • AYLIK (30 GÜN)",
+        pro_price_alt: "🔄 Yenilemede Yeni Şifre Yok • Güncel Fiyat Shopier'de",
         pro_sub: "3D Uydu DEM + Yapay Zeka Çoklu Oda Analizi + Tüm PC Modülleri",
         pro_f1: "✅ <strong>3D Uydu DEM Topoğrafya & Ön Arazi Etüdü (Açık)</strong>",
         pro_f2: "✅ <strong>Yapay Zeka (AI) Çoklu Oda / Hedef Raporlama (Açık)</strong>",
         pro_f3: "✅ 3D İzoyüzey, 4D Kesit, GPR B-Scan & Canlı PC Akışı",
         pro_f4: "✅ 7/24 Otomatik Anında E-Posta Teslimatı & Öncelikli Destek",
-        pro_gift_pill: "🎁 <strong>İLK ALIMA ÖZEL HEDİYE:</strong> İlk kez PC PRO VIP alanlara <strong>1.700 TL ($33) değerindeki 1 Aylık Android Mobil Uygulama Kodu</strong> e-posta ile ücretsiz hediye edilir! <em>(Sonraki aylarda mobil abonelik Google Play üzerinden ayrı yönetilir.)</em>",
-        pro_btn_main: "🛰️ PRO VIP AYLIK AL / YENİLE (7.000 TL)",
-        pro_btn_sub: "30 GÜNLÜK TAM YETKİ • OTOMATİK TESLİMAT (SHOPIER)",
+        pro_gift_pill: "🎁 <strong>İLK ALIMA ÖZEL HEDİYE:</strong> İlk kez PC PRO VIP alanlara <strong>1 Aylık Android Mobil Uygulama Kodu</strong> e-posta ile ücretsiz hediye edilir! <em>(Sonraki aylarda mobil abonelik Google Play üzerinden ayrı yönetilir.)</em>",
+        pro_btn_main: "🛰️ PRO VIP AYLIK AL / YENİLE",
+        pro_btn_sub: "GÜNCEL FİYATI GÖR & 30 GÜNLÜK OTOMATİK TESLİMAT (SHOPIER)",
         card_no_refund: "🔒 Dijital Lisans: İade ve Başka Bilgisayara Devir Yoktur",
         eco_title: "EKOSİSTEM, DONANIM VE İADE ŞARTLARI",
-        eco_text: "<em>MagPro Scan & Map</em> Android mobil uygulaması Google Play Store üzerinden aylık abonelikle (1.700 TL / $33) kullanılır. <strong>İlk kez PC PRO VIP aylık aboneliği alan kullanıcılarımıza 1 aylık mobil aktivasyon kodu e-posta ile ücretsiz hediye edilir</strong>; sonraki aylarda mobil abonelik Google Play üzerinden ayrı olarak devam ettirilir. Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href='#terms' class='inline-terms-link'>Resmi Lisans ve Yayın Kurallarına</a> tabidir.",
+        eco_text: "<em>MagPro Scan & Map</em> Android mobil uygulaması Google Play Store üzerinden aylık abonelikle kullanılır. <strong>İlk kez PC PRO VIP aylık aboneliği alan kullanıcılarımıza 1 aylık mobil aktivasyon kodu e-posta ile ücretsiz hediye edilir</strong>; sonraki aylarda mobil abonelik Google Play üzerinden ayrı olarak devam ettirilir. Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href='#terms' class='inline-terms-link'>Resmi Lisans ve Yayın Kurallarına</a> tabidir.",
         feat_badge: "MOBİL + MASAÜSTÜ ENTEGRASYON",
         feat_title: "MagPro V4 Sistem Modülleri",
         feat_desc: "Sahada telefonla veri toplayın, bilgisayarda 3D/4D ve uydu topografya motorlarıyla derinlemesine analiz edin.",
@@ -1671,11 +1631,9 @@
         st2_desc: "Copy your unique 12-digit Hardware ID displayed on the security lock screen at startup.",
         st3_title: "Subscribe & Auto-Extend",
         st3_desc: "Paste your 12-digit ID into the Order Note. Receive your key on first order; renewals automatically extend +30 days with no new key entry.",
-        monthly_only_banner: "📅 <span>MONTHLY SUBSCRIPTION MODEL ONLY:</span> Lifetime or one-time licenses are no longer offered. Subscribe only for the months you need.",
-        mob_plan_tag: "ANDROID MOBILE • MONTHLY",
-        mob_price_main: "$33",
-        per_month: "/ Month (30 Days)",
-        mob_price_alt: "🇹🇷 Turkey / Türkiye: 1,700 TRY / Month",
+        monthly_only_banner: "📅 <span>MONTHLY SUBSCRIPTION MODEL ONLY:</span> Lifetime or one-time licenses are no longer offered. Current pricing is displayed on Google Play Store and Shopier.",
+        mob_plan_tag: "ANDROID MOBILE • MONTHLY (30 DAYS)",
+        mob_price_alt: "📱 Current pricing is shown on Google Play Store",
         mob_plan_sub: "Professional 3D/2D Field Scanning on Your Phone",
         mob_f1: "✅ Live Waterfall (GPR) & 3D/2D Grid Field Scanning",
         mob_f2: "✅ ARCore Photo-Grid Mode & Precision Timed Logger",
@@ -1683,23 +1641,22 @@
         mob_f4: "✅ Real-Time Bluetooth LE & Wi-Fi PC Streaming",
         mob_f5: "✅ Easy Monthly Management via Google Play Store",
         mob_btn_main: "📱 SUBSCRIBE ON GOOGLE PLAY",
-        mob_btn_sub: "MONTHLY SUBSCRIPTION ($33 / 1,700 TRY)",
+        mob_btn_sub: "VIEW CURRENT PRICE & SUBSCRIBE (GOOGLE PLAY)",
         mob_card_note: "🔒 Google Play Subscription: Cancel Anytime",
         vip_ribbon: "FULL EDITION • PRO VIP",
-        pro_tag: "WINDOWS PC PRO VIP • MONTHLY",
-        pro_price_main: "7,000 TRY",
-        pro_price_alt: "🔄 No New Key on Renewal • Automatic +30-Day Extension",
+        pro_tag: "WINDOWS PC PRO VIP • MONTHLY (30 DAYS)",
+        pro_price_alt: "🔄 No New Key on Renewal • Current Price on Shopier",
         pro_sub: "3D Satellite DEM + AI Multi-Chamber Analysis + All PC Modules",
         pro_f1: "✅ <strong>3D Satellite DEM Topography & Pre-Survey Station (Unlocked)</strong>",
         pro_f2: "✅ <strong>AI Multi-Chamber, Partition Wall & Target Reporting (Unlocked)</strong>",
         pro_f3: "✅ 3D Isosurface, 4D Slices, GPR B-Scan & Live PC Streaming",
         pro_f4: "✅ 24/7 Automated Instant Email Delivery & Priority Support",
-        pro_gift_pill: "🎁 <strong>FIRST-TIME BONUS:</strong> First-time PC PRO VIP subscribers receive a <strong>FREE 1-Month Android Mobile App Code ($33 value)</strong> via email! <em>(Subsequent mobile months are managed separately via Google Play.)</em>",
-        pro_btn_main: "🛰️ GET / RENEW PRO VIP MONTHLY (7,000 TRY)",
-        pro_btn_sub: "30-DAY FULL ACCESS • INSTANT DELIVERY (SHOPIER)",
+        pro_gift_pill: "🎁 <strong>FIRST-TIME BONUS:</strong> First-time PC PRO VIP subscribers receive a <strong>FREE 1-Month Android Mobile App Code</strong> via email! <em>(Subsequent mobile months are managed separately via Google Play.)</em>",
+        pro_btn_main: "🛰️ GET / RENEW PRO VIP MONTHLY",
+        pro_btn_sub: "VIEW CURRENT PRICE & 30-DAY INSTANT DELIVERY (SHOPIER)",
         card_no_refund: "🔒 Digital License: Strictly Non-Refundable & Non-Transferable",
         eco_title: "ECOSYSTEM, HARDWARE & REFUND TERMS",
-        eco_text: "<em>MagPro Scan & Map</em> Android app is available on Google Play Store as a monthly subscription ($33 / 1,700 TRY). <strong>First-time PC PRO VIP monthly subscribers receive a complimentary 1-month mobile promo code via email</strong>; subsequent mobile renewals are managed separately via Google Play. Field scanning requires an Android device with a built-in <strong>Magnetometer (Compass) sensor</strong>. The Windows PC software updates seamlessly via Microsoft Store. <u>In accordance with digital goods regulations, instant-delivery hardware-bound software licenses are strictly non-refundable, non-returnable, and non-transferable to another PC.</u> All purchases and installations are subject to the <a href='#terms' class='inline-terms-link'>Official License & Broadcast Terms</a>.",
+        eco_text: "<em>MagPro Scan & Map</em> Android app is available on Google Play Store as a monthly subscription. <strong>First-time PC PRO VIP monthly subscribers receive a complimentary 1-month mobile promo code via email</strong>; subsequent mobile renewals are managed separately via Google Play. Field scanning requires an Android device with a built-in <strong>Magnetometer (Compass) sensor</strong>. The Windows PC software updates seamlessly via Microsoft Store. <u>In accordance with digital goods regulations, instant-delivery hardware-bound software licenses are strictly non-refundable, non-returnable, and non-transferable to another PC.</u> All purchases and installations are subject to the <a href='#terms' class='inline-terms-link'>Official License & Broadcast Terms</a>.",
         feat_badge: "MOBILE + DESKTOP INTEGRATION",
         feat_title: "MagPro V4 System Modules",
         feat_desc: "Collect field data with your smartphone and run deep 3D/4D and satellite topography analysis on your Windows PC.",
@@ -1784,11 +1741,9 @@
         st2_desc: "انسخ رقم تعريف الجهاز المكون من 12 خانة الظاهر في شاشة الحماية عند تشغيل البرنامج.",
         st3_title: "اشترك وجدد تلقائياً",
         st3_desc: "ضع الرقم في ملاحظات الطلب؛ يصلك المفتاح عند أول شراء، وفي التجديد يتمدد ترخيصك تلقائياً +30 يوماً دون إدخال مفتاح جديد.",
-        monthly_only_banner: "📅 <span>يتوفر نظام الاشتراك الشهري فقط:</span> لا تتوفر تراخيص مدى الحياة أو الشراء لمرة واحدة. استخدم النظام للأشهر التي تحتاجها فقط.",
-        mob_plan_tag: "تطبيق الأندرويد • شهري",
-        mob_price_main: "$33",
-        per_month: "/ شهرياً (30 يوماً)",
-        mob_price_alt: "🇹🇷 تركيا / Turkey: 1,700 ليرة تركية / شهرياً",
+        monthly_only_banner: "📅 <span>يتوفر نظام الاشتراك الشهري فقط:</span> لا تتوفر تراخيص مدى الحياة أو الشراء لمرة واحدة. يتم عرض الأسعار الحالية على Google Play Store و Shopier.",
+        mob_plan_tag: "تطبيق الأندرويد • شهري (30 يوماً)",
+        mob_price_alt: "📱 يتم عرض السعر الحالي في متجر Google Play",
         mob_plan_sub: "مسح ميداني احترافي 3D/2D باستخدام هاتفك",
         mob_f1: "✅ المسح المباشر (GPR Waterfall) والمسح الشبكي 3D/2D",
         mob_f2: "✅ وضع شبكة الواقع المعزز ARCore والمسجل الزمني الدقيق",
@@ -1796,23 +1751,22 @@
         mob_f4: "✅ بث مباشر فوري إلى الكمبيوتر عبر Bluetooth LE و Wi-Fi",
         mob_f5: "✅ إدارة سهلة للاشتراك الشهري عبر Google Play Store",
         mob_btn_main: "📱 اشترك عبر GOOGLE PLAY",
-        mob_btn_sub: "اشتراك شهري تلقائي ($33 / 1,700 TL)",
+        mob_btn_sub: "عرض السعر الحالي والاشتراك (GOOGLE PLAY)",
         mob_card_note: "🔒 اشتراك Google Play: يمكن الإلغاء في أي وقت",
         vip_ribbon: "النسخة الكاملة • PRO VIP",
-        pro_tag: "كمبيوتر ويندوز PRO VIP • شهري",
-        pro_price_main: "7,000 TL",
-        pro_price_alt: "🔄 بدون مفتاح جديد عند التجديد • تمديد تلقائي +30 يوماً",
+        pro_tag: "كمبيوتر ويندوز PRO VIP • شهري (30 يوماً)",
+        pro_price_alt: "🔄 بدون مفتاح جديد عند التجديد • السعر الحالي على Shopier",
         pro_sub: "تضاريس الأقمار الصناعية 3D DEM + تحليل AI للغرف المتعددة + كافة وحدات الكمبيوتر",
         pro_f1: "✅ <strong>وحدة تضاريس الأقمار الصناعية 3D DEM والمسح المسبق (مفتوحة)</strong>",
         pro_f2: "✅ <strong>تشخيص الغرف المتعددة والأهداف بالذكاء الاصطناعي AI (مفتوحة)</strong>",
         pro_f3: "✅ نمذجة 3D Isosurface ومقاطع 4D ورادار GPR B-Scan والبث المباشر",
         pro_f4: "✅ تسليم فوري وتلقائي عبر البريد الإلكتروني (7/24) ودعم فني ذو أولوية",
-        pro_gift_pill: "🎁 <strong>هدية أول اشتراك:</strong> يحصل المشتركون لأول مرة في باقة PC PRO VIP على <strong>كود مجاني لمدة شهر لتطبيق الأندرويد (بقيمة 33$)</strong> عبر البريد الإلكتروني! <em>(في الأشهر التالية يُدار اشتراك الهاتف بشكل مستقل عبر Google Play.)</em>",
-        pro_btn_main: "🛰️ اشترك / جدد باقة PRO VIP شهرياً (7,000 TL)",
-        pro_btn_sub: "صلاحية كاملة 30 يوماً • تسليم تلقائي (SHOPIER)",
+        pro_gift_pill: "🎁 <strong>هدية أول اشتراك:</strong> يحصل المشتركون لأول مرة في باقة PC PRO VIP على <strong>كود مجاني لمدة شهر لتطبيق الأندرويد</strong> عبر البريد الإلكتروني! <em>(في الأشهر التالية يُدار اشتراك الهاتف بشكل مستقل عبر Google Play.)</em>",
+        pro_btn_main: "🛰️ اشترك / جدد باقة PRO VIP شهرياً",
+        pro_btn_sub: "عرض السعر الحالي والتسليم التلقائي لـ 30 يوماً (SHOPIER)",
         card_no_refund: "🔒 ترخيص رقمي: لا يوجد استرجاع أو نقل لجهاز آخر",
         eco_title: "شروط النظام والأجهزة والاسترجاع",
-        eco_text: "تطبيق <em>MagPro Scan & Map</em> للأندرويد متوفر عبر Google Play Store بنظام الاشتراك الشهري ($33 / 1,700 TL). <strong>يحصل المشتركون لأول مرة في باقة PC PRO VIP الشهرية على كود تفعيل مجاني لشهر واحد لتطبيق الهاتف عبر البريد الإلكتروني</strong>، وفي الأشهر التالية يُدار اشتراك الهاتف بشكل مستقل عبر Google Play. يتطلب المسح الميداني هاتف أندرويد يحتوي على <strong>حساس بوصلة ومغناطيسية (Magnetometer)</strong> مدمج. يتم تحديث برنامج الكمبيوتر تلقائياً عبر متجر مايكروسوفت الرسمي. <u>وفقاً للوائح المنتجات الرقمية، لا يمكن الاسترجاع أو الإلغاء أو نقل الترخيص إلى كمبيوتر آخر بعد تسليم المفتاح.</u> تخضع جميع عمليات الشراء والتثبيت لـ <a href='#terms' class='inline-terms-link'>شروط الترخيص وقواعد البث الرسمية</a>.",
+        eco_text: "تطبيق <em>MagPro Scan & Map</em> للأندرويد متوفر عبر Google Play Store بنظام الاشتراك الشهري. <strong>يحصل المشتركون لأول مرة في باقة PC PRO VIP الشهرية على كود تفعيل مجاني لشهر واحد لتطبيق الهاتف عبر البريد الإلكتروني</strong>، وفي الأشهر التالية يُدار اشتراك الهاتف بشكل مستقل عبر Google Play. يتطلب المسح الميداني هاتف أندرويد يحتوي على <strong>حساس بوصلة ومغناطيسية (Magnetometer)</strong> مدمج. يتم تحديث برنامج الكمبيوتر تلقائياً عبر متجر مايكروسوفت الرسمي. <u>وفقاً للوائح المنتجات الرقمية، لا يمكن الاسترجاع أو الإلغاء أو نقل الترخيص إلى كمبيوتر آخر بعد تسليم المفتاح.</u> تخضع جميع عمليات الشراء والتثبيت لـ <a href='#terms' class='inline-terms-link'>شروط الترخيص وقواعد البث الرسمية</a>.",
         feat_badge: "تكامل الهاتف + الكمبيوتر",
         feat_title: "وحدات نظام MagPro V4",
         feat_desc: "اجمع البيانات الميدانية بهاتفك وقم بإجراء تحليل معمق ثلاثي/رباعي الأبعاد وتضاريس فضائية على كمبيوتر ويندوز.",
