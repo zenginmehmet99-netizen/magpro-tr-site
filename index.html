@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MagPro Tech | V4 3D/4D Jeofizik Yeraltı Görüntüleme &amp; Kurulum Merkezi</title>
-  <meta name="description" content="MagPro Scan & Map (Android) ve MagPro PC V4 3D/4D Jeofizik Manyetik Anomali, Uydu DEM ve GPR B-Scan Görüntüleme Yazılımları Resmi Kurulum ve Lisans Merkezi." />
+  <meta name="description" content="MagPro Scan & Map (Android) ve MagPro PC V4 PRO VIP 3D/4D Jeofizik Manyetik Anomali, Uydu DEM ve GPR B-Scan Görüntüleme Yazılımları Resmi Kurulum ve Aylık Abonelik Merkezi." />
   <style>
     :root {
       --bg-main: #0A0A0A;
@@ -24,11 +24,12 @@
       --radius: 14px;
     }
 
-   * {
+    * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
+
     html {
       scroll-behavior: smooth;
     }
@@ -583,6 +584,23 @@
       color: var(--text-muted);
     }
 
+    /* Monthly-Only Notice Banner */
+    .monthly-banner {
+      background: rgba(0, 255, 225, 0.08);
+      border: 1px solid var(--cyan-border);
+      border-radius: 11px;
+      padding: 12px 18px;
+      text-align: center;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #E2E8F0;
+      margin-bottom: 20px;
+    }
+
+    .monthly-banner span {
+      color: var(--cyan);
+    }
+
     /* Pricing Cards */
     .pricing-grid {
       display: grid;
@@ -600,15 +618,16 @@
       position: relative;
     }
 
-    .card-std {
-      border: 1.5px solid var(--gold);
-      box-shadow: 0 8px 26px rgba(255, 204, 0, 0.08);
+    .card-mobile {
+      border: 1.5px solid #10B981;
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.06) 0%, var(--bg-card) 100%);
+      box-shadow: 0 8px 26px rgba(16, 185, 129, 0.10);
     }
 
     .card-pro {
       border: 2px solid var(--cyan);
-      background: linear-gradient(180deg, rgba(0, 255, 225, 0.06) 0%, var(--bg-card) 100%);
-      box-shadow: 0 8px 32px rgba(0, 255, 225, 0.14);
+      background: linear-gradient(180deg, rgba(0, 255, 225, 0.07) 0%, var(--bg-card) 100%);
+      box-shadow: 0 8px 32px rgba(0, 255, 225, 0.15);
     }
 
     .vip-ribbon {
@@ -638,9 +657,9 @@
       margin-bottom: 10px;
     }
 
-    .tag-std {
-      background: rgba(255, 204, 0, 0.15);
-      color: var(--gold);
+    .tag-mob {
+      background: rgba(16, 185, 129, 0.18);
+      color: #34D399;
     }
 
     .tag-pro {
@@ -654,10 +673,46 @@
       margin-bottom: 6px;
     }
 
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin: 12px 0 8px 0;
+      flex-wrap: wrap;
+    }
+
+    .price-main {
+      font-size: 30px;
+      font-weight: 900;
+      color: #FFFFFF;
+      letter-spacing: -0.5px;
+    }
+
+    .card-mobile .price-main {
+      color: #34D399;
+    }
+
+    .card-pro .price-main {
+      color: var(--cyan);
+    }
+
+    .price-period {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .price-alt {
+      font-size: 12.5px;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
     .tier-desc {
       font-size: 13.5px;
       color: var(--text-muted);
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
 
     .pkg-features {
@@ -676,9 +731,19 @@
       gap: 9px;
     }
 
-    .pkg-features li.disabled {
-      color: #64748B;
-      text-decoration: line-through;
+    .gift-pill {
+      background: rgba(0, 255, 102, 0.09);
+      border: 1px dashed #00FF66;
+      color: #A7F3D0;
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      line-height: 1.5;
+      margin-bottom: 18px;
+    }
+
+    .gift-pill strong {
+      color: #00FF66;
     }
 
     .buy-btn {
@@ -698,9 +763,10 @@
       opacity: 0.95;
     }
 
-    .btn-std-buy {
-      background: var(--gold);
+    .btn-mob-buy {
+      background: #10B981;
       color: #050508;
+      box-shadow: 0 0 18px rgba(16, 185, 129, 0.28);
     }
 
     .btn-pro-buy {
@@ -1072,7 +1138,7 @@
       </a>
 
       <nav class="nav-links">
-        <a href="#download-center" class="nav-highlight" data-i18n="nav_buy">🛒 Kurulum &amp; Satın Al</a>
+        <a href="#download-center" class="nav-highlight" data-i18n="nav_buy">🛒 Kurulum &amp; Abonelik</a>
         <a href="#features" data-i18n="nav_features">Özellikler &amp; V4</a>
         <a href="#manuals" data-i18n="nav_manuals">Kılavuzlar</a>
         <a href="#faq" data-i18n="nav_faq">SSS</a>
@@ -1091,7 +1157,7 @@
     </div>
 
     <div class="mobile-drawer" id="mobileDrawer">
-      <a href="#download-center" onclick="toggleMobileMenu()" data-i18n="nav_buy">🛒 Kurulum &amp; Satın Al</a>
+      <a href="#download-center" onclick="toggleMobileMenu()" data-i18n="nav_buy">🛒 Kurulum &amp; Abonelik</a>
       <a href="#features" onclick="toggleMobileMenu()" data-i18n="nav_features">Özellikler &amp; V4</a>
       <a href="#manuals" onclick="toggleMobileMenu()" data-i18n="nav_manuals">Kılavuzlar</a>
       <a href="#faq" onclick="toggleMobileMenu()" data-i18n="nav_faq">SSS</a>
@@ -1105,13 +1171,13 @@
     <div class="container">
       <div class="status-pill">
         <span class="pulse-dot"></span>
-        <span data-i18n="hero_badge">Resmi Sürüm V4.0.35 • Doğrulanmış &amp; Güvenli</span>
+        <span data-i18n="hero_badge">Resmi Sürüm V4.0.35 • Sadece Aylık Abonelik Modeli</span>
       </div>
       <h1 data-i18n="hero_title">MagPro <span>V4</span> 3D/4D Jeofizik Görüntüleme Ekosistemi</h1>
       <p data-i18n="hero_sub">Harici sensör veya kablo gerektirmeden akıllı telefonunuz ve Windows bilgisayarınızla yüksek hassasiyetli manyetik anomali, boşluk, tünel ve 3D uydu topografya analizi.</p>
 
       <div class="hero-cta-row">
-        <a class="btn-primary" href="#download-center" data-i18n="hero_btn_buy">🛒 Kurulum Merkezi &amp; Lisans Paketleri</a>
+        <a class="btn-primary" href="#download-center" data-i18n="hero_btn_buy">🛒 Kurulum Merkezi &amp; Aylık Abonelik</a>
         <a class="btn-outline" href="https://apps.microsoft.com/detail/9P4DCMZ2SN7L" target="_blank" rel="noopener noreferrer" data-i18n="hero_btn_ms">🪟 Microsoft Store (Windows)</a>
         <a class="btn-outline" href="https://play.google.com/store/apps/details?id=com.magpro.scanmap&pcampaignid=web_share" target="_blank" rel="noopener noreferrer">▶ Google Play (Android)</a>
       </div>
@@ -1143,13 +1209,13 @@
     </div>
   </section>
 
-  <!-- INSTALLATION CENTER & LICENSE PACKAGES -->
+  <!-- INSTALLATION CENTER & MONTHLY SUBSCRIPTIONS -->
   <section id="download-center">
     <div class="container">
       <div class="section-head">
         <span class="badge-tag">⚡ MAGPRO V4 3D GEOPHYSICS ENGINE</span>
-        <h2 data-i18n="dl_sec_title">Kurulum Merkezi &amp; Lisans Paketleri</h2>
-        <p data-i18n="dl_sec_sub">Önce resmi Microsoft Store üzerinden kurulumu yapın, 12 haneli Donanım Kimliğinizi kopyalayın ve lisansınızı aktif edin.</p>
+        <h2 data-i18n="dl_sec_title">Kurulum Merkezi &amp; Aylık Abonelik Planları</h2>
+        <p data-i18n="dl_sec_sub">Sistemlerimizde yalnızca aylık (30 günlük) abonelik modeli mevcuttur. Kurulumu yapın, 12 haneli Donanım Kimliğinizi kopyalayın ve hemen başlayın.</p>
       </div>
 
       <!-- 1. STRICT NO-REFUND WARNING -->
@@ -1182,7 +1248,7 @@
 
       <!-- 3. 3 EASY STEPS -->
       <div class="steps-container">
-        <h3 data-i18n="steps_head">⚙️ OTOMATİK LİSANS TESLİMAT SÜRECİ (3 KOLAY ADIM)</h3>
+        <h3 data-i18n="steps_head">⚙️ OTOMATİK LİSANS TESLİMAT &amp; YENİLEME SÜRECİ (3 KOLAY ADIM)</h3>
         <div class="grid-3">
           <div class="step-item">
             <div class="step-num">1</div>
@@ -1196,59 +1262,75 @@
           </div>
           <div class="step-item">
             <div class="step-num">3</div>
-            <h4 data-i18n="st3_title">Satın Alın &amp; Anında Alın</h4>
-            <p data-i18n="st3_desc">Sipariş notuna 12 haneli kimliğinizi yazın; anahtarınız e-postanıza otomatik gelsin.</p>
+            <h4 data-i18n="st3_title">Abone Olun &amp; Otomatik Uzatın</h4>
+            <p data-i18n="st3_desc">Sipariş notuna 12 haneli ID'nizi yazın. İlk alımda anahtarınız gelir; sonraki aylarda yeni şifre girmeden otomatik +30 gün uzar.</p>
           </div>
         </div>
       </div>
 
-      <!-- 4. SHOPIER PACKAGE CARDS -->
+      <!-- MONTHLY ONLY NOTICE -->
+      <div class="monthly-banner" data-i18n="monthly_only_banner">
+        📅 <span>SADECE AYLIK ABONELİK MODELİ MEVCUTTUR:</span> Ömür boyu veya tek seferlik satış yapılmamaktadır. İhtiyacınız olan ay kadar kullanın.
+      </div>
+
+      <!-- 4. MONTHLY SUBSCRIPTION CARDS (ANDROID + PC PRO VIP) -->
       <div class="pricing-grid">
-        <!-- STANDARD EDITION -->
-        <div class="pricing-card card-std">
+        <!-- ANDROID MOBILE MONTHLY -->
+        <div class="pricing-card card-mobile">
           <div>
-            <span class="tier-tag tag-std" data-i18n="std_tag">STANDART SÜRÜM</span>
-            <h3>MAGPRO V4 STANDART</h3>
-            <p class="tier-desc" data-i18n="std_sub">Profesyonel 3D Yeraltı Sensör Analizi</p>
+            <span class="tier-tag tag-mob" data-i18n="mob_plan_tag">ANDROID MOBİL • AYLIK</span>
+            <h3>MAGPRO SCAN &amp; MAP</h3>
+            <div class="price-row">
+              <span class="price-main" data-i18n="mob_price_main">1.700 TL</span>
+              <span class="price-period" data-i18n="per_month">/ Ay (30 Gün)</span>
+            </div>
+            <div class="price-alt" data-i18n="mob_price_alt">🌍 Yurt Dışı / International: $33 / Month</div>
+            <p class="tier-desc" data-i18n="mob_plan_sub">Telefonunuzla Profesyonel 3D/2D Saha Taraması</p>
             <ul class="pkg-features">
-              <li data-i18n="std_f1">✅ Gerçek Zamanlı Bluetooth LE &amp; Wi-Fi Veri Aktarımı</li>
-              <li data-i18n="std_f2">✅ 2D Isı Haritası, Canlı GPR B-Scan &amp; 3D İzoyüzey</li>
-              <li data-i18n="std_f3">✅ Gelişmiş Sinyal Filtreleme &amp; Derinlik Tahmini</li>
-              <li data-i18n="std_f4">✅ Yapay Zeka (AI) Saha Raporu &amp; Ömür Boyu PC Lisansı</li>
-              <li class="disabled" data-i18n="std_f5">❌ 3D Uydu DEM Topoğrafya Modülü</li>
-              <li class="disabled" data-i18n="std_f6">❌ Uydu Üzerinden Çoklu Oda &amp; Ön Mezar Tespiti</li>
+              <li data-i18n="mob_f1">✅ Canlı Şelale (GPR) &amp; 3D/2D Grid Saha Taraması</li>
+              <li data-i18n="mob_f2">✅ ARCore Fotoğraf-Grid Modu &amp; Hassas Zamanlı Logger</li>
+              <li data-i18n="mob_f3">✅ GPS Konum Kaydı &amp; Google Earth (KML) Dışa Aktarım</li>
+              <li data-i18n="mob_f4">✅ Gerçek Zamanlı Bluetooth LE &amp; Wi-Fi PC Yayını</li>
+              <li data-i18n="mob_f5">✅ Google Play Store Üzerinden Kolay Aylık Yönetim</li>
             </ul>
           </div>
           <div>
-            <a href="https://www.shopier.com/MagPro_Tech/53019691" target="_blank" rel="noopener noreferrer" class="buy-btn btn-std-buy">
-              <span class="b-main" data-i18n="std_btn_main">📦 STANDART PAKET SATIN AL</span>
-              <span class="b-sub" data-i18n="std_btn_sub">ANINDA OTOMATİK E-POSTA TESLİMATI (SHOPIER)</span>
+            <a href="https://play.google.com/store/apps/details?id=com.magpro.scanmap&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="buy-btn btn-mob-buy">
+              <span class="b-main" data-i18n="mob_btn_main">📱 GOOGLE PLAY'DEN ABONE OL</span>
+              <span class="b-sub" data-i18n="mob_btn_sub">OTOMATİK AYLIK ABONELİK (1.700 TL / $33)</span>
             </a>
-            <div class="no-refund-note" data-i18n="card_no_refund">🔒 Dijital Lisans: İade ve Değişim Yoktur</div>
+            <div class="no-refund-note" data-i18n="mob_card_note">🔒 Google Play Aboneliği: İstediğiniz Zaman İptal Edilebilir</div>
           </div>
         </div>
 
-        <!-- PRO VIP EDITION -->
+        <!-- PC PRO VIP MONTHLY -->
         <div class="pricing-card card-pro">
-          <div class="vip-ribbon" data-i18n="vip_ribbon">EN ÇOK TERCİH EDİLEN</div>
+          <div class="vip-ribbon" data-i18n="vip_ribbon">EN GÜÇLÜ PAKET • FULL PRO</div>
           <div>
-            <span class="tier-tag tag-pro" data-i18n="pro_tag">PRO VIP SÜRÜM • FULL</span>
+            <span class="tier-tag tag-pro" data-i18n="pro_tag">WINDOWS PC PRO VIP • AYLIK</span>
             <h3>MAGPRO V4 PRO VIP</h3>
-            <p class="tier-desc" data-i18n="pro_sub">3D Uydu DEM + Yapay Zeka Çoklu Oda Analizi</p>
+            <div class="price-row">
+              <span class="price-main" data-i18n="pro_price_main">7.000 TL</span>
+              <span class="price-period" data-i18n="per_month">/ Ay (30 Gün)</span>
+            </div>
+            <div class="price-alt" data-i18n="pro_price_alt">🔄 Yenilemede Yeni Şifre Yok • Otomatik +30 Gün Uzatma</div>
+            <p class="tier-desc" data-i18n="pro_sub">3D Uydu DEM + Yapay Zeka Çoklu Oda Analizi + Tüm PC Modülleri</p>
             <ul class="pkg-features">
-              <li data-i18n="pro_f1">✅ <strong>Standart Paketin Tüm Özellikleri Dahil</strong></li>
-              <li data-i18n="pro_f2">✅ <strong>3D Uydu DEM Topoğrafya &amp; Ön Arazi Etüdü (Açık)</strong></li>
-              <li data-i18n="pro_f3">✅ <strong>Yapay Zeka (AI) Çoklu Oda / Hedef Teşhisi (Açık)</strong></li>
-              <li data-i18n="pro_f4">✅ Öncelikli Teknik Destek &amp; Ömür Boyu PC Lisansı</li>
-              <li data-i18n="pro_f5">✅ Otomatik Anında E-Posta Teslimatı (7/24)</li>
+              <li data-i18n="pro_f1">✅ <strong>3D Uydu DEM Topoğrafya &amp; Ön Arazi Etüdü (Açık)</strong></li>
+              <li data-i18n="pro_f2">✅ <strong>Yapay Zeka (AI) Çoklu Oda / Hedef Raporlama (Açık)</strong></li>
+              <li data-i18n="pro_f3">✅ 3D İzoyüzey, 4D Kesit, GPR B-Scan &amp; Canlı PC Akışı</li>
+              <li data-i18n="pro_f4">✅ 7/24 Otomatik Anında E-Posta Teslimatı &amp; Öncelikli Destek</li>
             </ul>
+            <div class="gift-pill" data-i18n="pro_gift_pill">
+              🎁 <strong>İLK ALIMA ÖZEL HEDİYE:</strong> İlk kez PC PRO VIP alanlara <strong>1.700 TL ($33) değerindeki 1 Aylık Android Mobil Uygulama Kodu</strong> e-posta ile ücretsiz hediye edilir! <em>(Sonraki aylarda mobil abonelik Google Play üzerinden ayrı yönetilir.)</em>
+            </div>
           </div>
           <div>
             <a href="https://www.shopier.com/MagPro_Tech/53018299" target="_blank" rel="noopener noreferrer" class="buy-btn btn-pro-buy">
-              <span class="b-main" data-i18n="pro_btn_main">🛰️ PRO VIP PAKET SATIN AL</span>
-              <span class="b-sub" data-i18n="pro_btn_sub">3D UYDU DEM + AI ANALİZ (SHOPIER)</span>
+              <span class="b-main" data-i18n="pro_btn_main">🛰️ PRO VIP AYLIK AL / YENİLE (7.000 TL)</span>
+              <span class="b-sub" data-i18n="pro_btn_sub">30 GÜNLÜK TAM YETKİ • OTOMATİK TESLİMAT (SHOPIER)</span>
             </a>
-            <div class="no-refund-note" data-i18n="card_no_refund">🔒 Dijital Lisans: İade ve Değişim Yoktur</div>
+            <div class="no-refund-note" data-i18n="card_no_refund">🔒 Dijital Lisans: İade ve Başka Bilgisayara Devir Yoktur</div>
           </div>
         </div>
       </div>
@@ -1258,7 +1340,7 @@
         <div class="warn-icon">📱</div>
         <div>
           <strong class="warn-title" data-i18n="eco_title">EKOSİSTEM, DONANIM VE İADE ŞARTLARI</strong>
-          <p data-i18n="eco_text"><em>MagPro Scan &amp; Map</em> Android mobil uygulaması Google Play Store üzerinden indirilir (PC lisansı alan kullanıcılarımıza mobil aktivasyon için hediye promosyon kodu e-posta ile gönderilmektedir). Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href="#terms" class="inline-terms-link">Resmi Lisans ve Yayın Kurallarına</a> tabidir.</p>
+          <p data-i18n="eco_text"><em>MagPro Scan &amp; Map</em> Android mobil uygulaması Google Play Store üzerinden aylık abonelikle (1.700 TL / $33) kullanılır. <strong>İlk kez PC PRO VIP aylık aboneliği alan kullanıcılarımıza 1 aylık mobil aktivasyon kodu e-posta ile ücretsiz hediye edilir</strong>; sonraki aylarda mobil abonelik Google Play üzerinden ayrı olarak devam ettirilir. Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href="#terms" class="inline-terms-link">Resmi Lisans ve Yayın Kurallarına</a> tabidir.</p>
         </div>
       </div>
     </div>
@@ -1290,7 +1372,7 @@
 
         <!-- Desktop Card -->
         <div class="card card-cyan">
-          <h3 data-i18n="pc_title">💻 MagPro PC V4 (Windows 10/11 64-Bit)</h3>
+          <h3 data-i18n="pc_title">💻 MagPro PC V4 PRO VIP (Windows 10/11 64-Bit)</h3>
           <ul class="check-list">
             <li data-i18n="pc_li1"><strong>3D İzoyüzey &amp; 4D Hacimsel Kesit:</strong> Oda, mahzen, tünel ve metal hedefleri katmanlı olarak modeller.</li>
             <li data-i18n="pc_li2"><strong>3D Uydu Topografya &amp; DEM İstasyonu (PRO):</strong> Sahaya çıkmadan koordinatla parsel kotu, 25m mikro odak ve çoklu oda AI ön keşfi yapar.</li>
@@ -1298,7 +1380,7 @@
             <li data-i18n="pc_li4"><strong>Yapay Zeka Destekli Analiz Raporu:</strong> Anomali derinliği ve toprak mineralizasyon kalibrasyonu sunar.</li>
           </ul>
           <div class="ar-callout" data-i18n="pc_note">
-            <strong>Ömür Boyu PC Lisans Avantajı:</strong> Ömür Boyu MagPro PC paketlerinden birini alan kullanıcılara Android uygulaması için <strong>Ömür Boyu Google Play Aktivasyon Kodu</strong> e-posta ile ücretsiz hediye edilir.
+            <strong>İlk Ay Hediye &amp; Zahmetsiz Yenileme:</strong> İlk kez PRO VIP Aylık PC aboneliği alanlara <strong>1 Aylık Android Google Play Kodu</strong> ücretsiz hediye edilir. Sonraki aylarda aynı 12 haneli ID ile yenileme yaptığınızda <strong>yeni şifre girmeden</strong> mevcut kurulumunuz otomatik +30 gün uzar.
           </div>
         </div>
       </div>
@@ -1330,7 +1412,7 @@
           <tr>
             <td class="crit" data-i18n="cmp_r2_c1">Maliyet &amp; Bakım</td>
             <td class="trad" data-i18n="cmp_r2_c2">On binlerce dolar maliyet, gümrük ve arıza riski.</td>
-            <td class="mag" data-i18n="cmp_r2_c3">Tek seferlik ömür boyu yazılım lisansı, sıfır donanım arızası.</td>
+            <td class="mag" data-i18n="cmp_r2_c3">Esnek aylık abonelik modeli, sıfır donanım arızası ve bakım maliyeti.</td>
           </tr>
           <tr>
             <td class="crit" data-i18n="cmp_r3_c1">Görüntüleme &amp; Analiz</td>
@@ -1386,8 +1468,8 @@
         </details>
 
         <details>
-          <summary data-i18n="faq_q4">PC lisans anahtarı nasıl üretilir, iade veya başka bilgisayara devir yapılır mı?</summary>
-          <div class="faq-body" data-i18n="faq_a4">MagPro PC lisans anahtarları kurulum yaptığınız bilgisayarın 12 haneli Donanım Kimliğine (Hardware ID) özel olarak kalıcı şekilde üretilir. Bu nedenle satın almadan önce programı Microsoft Store üzerinden ücretsiz indirip kurmanız önerilir; anahtar teslim edildikten sonra ücret iadesi veya başka bilgisayara devir yapılmamaktadır.</div>
+          <summary data-i18n="faq_q4">Aylık PC aboneliği nasıl yenilenir, iade veya başka bilgisayara devir yapılır mı?</summary>
+          <div class="faq-body" data-i18n="faq_a4">MagPro V4 PRO VIP aylık lisansı bilgisayarınızın 12 haneli Donanım Kimliğine (Hardware ID) özel olarak 30 günlük tanımlanır. Süreniz dolduğunda Shopier'den aynı 12 haneli ID ile yeniden sipariş verdiğinizde yeni şifre girmenize gerek kalmadan mevcut kurulumunuz otomatik olarak +30 gün uzatılır. Anahtar teslim edildikten sonra ücret iadesi veya başka bilgisayara devir yapılmamaktadır.</div>
         </details>
       </div>
     </div>
@@ -1445,22 +1527,22 @@
   <script>
     const translations = {
       tr: {
-        nav_buy: "🛒 Kurulum & Satın Al",
+        nav_buy: "🛒 Kurulum & Abonelik",
         nav_features: "Özellikler & V4",
         nav_manuals: "Kılavuzlar",
         nav_faq: "SSS",
         nav_terms: "Lisans Şartları",
         nav_contact: "İletişim",
-        hero_badge: "Resmi Sürüm V4.0.35 • Doğrulanmış & Güvenli",
+        hero_badge: "Resmi Sürüm V4.0.35 • Sadece Aylık Abonelik Modeli",
         hero_title: "MagPro <span>V4</span> 3D/4D Jeofizik Görüntüleme Ekosistemi",
         hero_sub: "Harici sensör veya kablo gerektirmeden akıllı telefonunuz ve Windows bilgisayarınızla yüksek hassasiyetli manyetik anomali, boşluk, tünel ve 3D uydu topografya analizi.",
-        hero_btn_buy: "🛒 Kurulum Merkezi & Lisans Paketleri",
+        hero_btn_buy: "🛒 Kurulum Merkezi & Aylık Abonelik",
         hero_btn_ms: "🪟 Microsoft Store (Windows)",
         warn_text: "<strong>ÖNEMLİ UYARI:</strong> Eğitim videolarımız resmi YouTube kanalımızdadır. Videoları izlemeden, sistemin çalışma prensibini ve cihaz uyumluluğunu incelemeden <strong>kesinlikle satın alım veya indirme yapmayınız.</strong> Ayrıca aşağıdaki bölümden Kullanma Kılavuzlarını indirip inceleyiniz.",
         yt_sub: "Saha Testleri, 3D Analiz & Kullanım Rehberi Videoları",
         yt_btn: "VİDEOLARI YOUTUBE'DA İZLE",
-        dl_sec_title: "Kurulum Merkezi & Lisans Paketleri",
-        dl_sec_sub: "Önce resmi Microsoft Store üzerinden kurulumu yapın, 12 haneli Donanım Kimliğinizi kopyalayın ve lisansınızı aktif edin.",
+        dl_sec_title: "Kurulum Merkezi & Aylık Abonelik Planları",
+        dl_sec_sub: "Sistemlerimizde yalnızca aylık (30 günlük) abonelik modeli mevcuttur. Kurulumu yapın, 12 haneli Donanım Kimliğinizi kopyalayın ve hemen başlayın.",
         refund_title: "DİJİTAL LİSANS & KESİN İADE POLİTİKASI",
         refund_text: "<strong>Kesinlikle İade ve Devir Yoktur:</strong> Dijital lisans anahtarları cihazınızın 12 haneli donanım kimliğine (Hardware ID) özel olarak anında üretildiği için, <u>anahtar teslim edildikten sonra hiçbir koşulda ücret iadesi, iptal veya başka bilgisayara devir yapılmamaktadır</u>. Lisans satın almadan önce programı Microsoft Store üzerinden ücretsiz indirip bilgisayarınıza kurabilirsiniz.",
         step1_box_title: "💾 1. ADIM: MAGPRO V4 PC & MOBİL UYGULAMA İNDİRME",
@@ -1469,36 +1551,42 @@
         btn_ms_sub: "RESMİ WINDOWS UYGULAMASI • DOĞRULANMIŞ KURULUM",
         btn_gp_main: "📱 GOOGLE PLAY STORE MOBİL UYGULAMA",
         btn_gp_sub: "ANDROID UYGULAMASINI İNDİRİN (MAGPRO SCAN & MAP)",
-        steps_head: "⚙️ OTOMATİK LİSANS TESLİMAT SÜRECİ (3 KOLAY ADIM)",
+        steps_head: "⚙️ OTOMATİK LİSANS TESLİMAT & YENİLEME SÜRECİ (3 KOLAY ADIM)",
         st1_title: "Microsoft Store'dan Kurun",
         st1_desc: "Yukarıdaki Microsoft Store butonundan MagPro V4 uygulamasını Windows bilgisayarınıza yükleyin.",
         st2_title: "12 Haneli ID'yi Kopyalayın",
         st2_desc: "Program açılışındaki güvenlik ekranından 12 haneli Donanım Kimliğinizi kopyalayın.",
-        st3_title: "Satın Alın & Anında Alın",
-        st3_desc: "Sipariş notuna 12 haneli kimliğinizi yazın; anahtarınız e-postanıza otomatik gelsin.",
-        std_tag: "STANDART SÜRÜM",
-        std_sub: "Profesyonel 3D Yeraltı Sensör Analizi",
-        std_f1: "✅ Gerçek Zamanlı Bluetooth LE & Wi-Fi Veri Aktarımı",
-        std_f2: "✅ 2D Isı Haritası, Canlı GPR B-Scan & 3D İzoyüzey",
-        std_f3: "✅ Gelişmiş Sinyal Filtreleme & Derinlik Tahmini",
-        std_f4: "✅ Yapay Zeka (AI) Saha Raporu & Ömür Boyu PC Lisansı",
-        std_f5: "❌ 3D Uydu DEM Topoğrafya Modülü",
-        std_f6: "❌ Uydu Üzerinden Çoklu Oda & Ön Mezar Tespiti",
-        std_btn_main: "📦 STANDART PAKET SATIN AL",
-        std_btn_sub: "ANINDA OTOMATİK E-POSTA TESLİMATI (SHOPIER)",
-        vip_ribbon: "EN ÇOK TERCİH EDİLEN",
-        pro_tag: "PRO VIP SÜRÜM • FULL",
-        pro_sub: "3D Uydu DEM + Yapay Zeka Çoklu Oda Analizi",
-        pro_f1: "✅ <strong>Standart Paketin Tüm Özellikleri Dahil</strong>",
-        pro_f2: "✅ <strong>3D Uydu DEM Topoğrafya & Ön Arazi Etüdü (Açık)</strong>",
-        pro_f3: "✅ <strong>Yapay Zeka (AI) Çoklu Oda / Hedef Teşhisi (Açık)</strong>",
-        pro_f4: "✅ Öncelikli Teknik Destek & Ömür Boyu PC Lisansı",
-        pro_f5: "✅ Otomatik Anında E-Posta Teslimatı (7/24)",
-        pro_btn_main: "🛰️ PRO VIP PAKET SATIN AL",
-        pro_btn_sub: "3D UYDU DEM + AI ANALİZ (SHOPIER)",
-        card_no_refund: "🔒 Dijital Lisans: İade ve Değişim Yoktur",
+        st3_title: "Abone Olun & Otomatik Uzatın",
+        st3_desc: "Sipariş notuna 12 haneli ID'nizi yazın. İlk alımda anahtarınız gelir; sonraki aylarda yeni şifre girmeden otomatik +30 gün uzar.",
+        monthly_only_banner: "📅 <span>SADECE AYLIK ABONELİK MODELİ MEVCUTTUR:</span> Ömür boyu veya tek seferlik satış yapılmamaktadır. İhtiyacınız olan ay kadar kullanın.",
+        mob_plan_tag: "ANDROID MOBİL • AYLIK",
+        mob_price_main: "1.700 TL",
+        per_month: "/ Ay (30 Gün)",
+        mob_price_alt: "🌍 Yurt Dışı / International: $33 / Month",
+        mob_plan_sub: "Telefonunuzla Profesyonel 3D/2D Saha Taraması",
+        mob_f1: "✅ Canlı Şelale (GPR) & 3D/2D Grid Saha Taraması",
+        mob_f2: "✅ ARCore Fotoğraf-Grid Modu & Hassas Zamanlı Logger",
+        mob_f3: "✅ GPS Konum Kaydı & Google Earth (KML) Dışa Aktarım",
+        mob_f4: "✅ Gerçek Zamanlı Bluetooth LE & Wi-Fi PC Yayını",
+        mob_f5: "✅ Google Play Store Üzerinden Kolay Aylık Yönetim",
+        mob_btn_main: "📱 GOOGLE PLAY'DEN ABONE OL",
+        mob_btn_sub: "OTOMATİK AYLIK ABONELİK (1.700 TL / $33)",
+        mob_card_note: "🔒 Google Play Aboneliği: İstediğiniz Zaman İptal Edilebilir",
+        vip_ribbon: "EN GÜÇLÜ PAKET • FULL PRO",
+        pro_tag: "WINDOWS PC PRO VIP • AYLIK",
+        pro_price_main: "7.000 TL",
+        pro_price_alt: "🔄 Yenilemede Yeni Şifre Yok • Otomatik +30 Gün Uzatma",
+        pro_sub: "3D Uydu DEM + Yapay Zeka Çoklu Oda Analizi + Tüm PC Modülleri",
+        pro_f1: "✅ <strong>3D Uydu DEM Topoğrafya & Ön Arazi Etüdü (Açık)</strong>",
+        pro_f2: "✅ <strong>Yapay Zeka (AI) Çoklu Oda / Hedef Raporlama (Açık)</strong>",
+        pro_f3: "✅ 3D İzoyüzey, 4D Kesit, GPR B-Scan & Canlı PC Akışı",
+        pro_f4: "✅ 7/24 Otomatik Anında E-Posta Teslimatı & Öncelikli Destek",
+        pro_gift_pill: "🎁 <strong>İLK ALIMA ÖZEL HEDİYE:</strong> İlk kez PC PRO VIP alanlara <strong>1.700 TL ($33) değerindeki 1 Aylık Android Mobil Uygulama Kodu</strong> e-posta ile ücretsiz hediye edilir! <em>(Sonraki aylarda mobil abonelik Google Play üzerinden ayrı yönetilir.)</em>",
+        pro_btn_main: "🛰️ PRO VIP AYLIK AL / YENİLE (7.000 TL)",
+        pro_btn_sub: "30 GÜNLÜK TAM YETKİ • OTOMATİK TESLİMAT (SHOPIER)",
+        card_no_refund: "🔒 Dijital Lisans: İade ve Başka Bilgisayara Devir Yoktur",
         eco_title: "EKOSİSTEM, DONANIM VE İADE ŞARTLARI",
-        eco_text: "<em>MagPro Scan & Map</em> Android mobil uygulaması Google Play Store üzerinden indirilir (PC lisansı alan kullanıcılarımıza mobil aktivasyon için hediye promosyon kodu e-posta ile gönderilmektedir). Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href='#terms' class='inline-terms-link'>Resmi Lisans ve Yayın Kurallarına</a> tabidir.",
+        eco_text: "<em>MagPro Scan & Map</em> Android mobil uygulaması Google Play Store üzerinden aylık abonelikle (1.700 TL / $33) kullanılır. <strong>İlk kez PC PRO VIP aylık aboneliği alan kullanıcılarımıza 1 aylık mobil aktivasyon kodu e-posta ile ücretsiz hediye edilir</strong>; sonraki aylarda mobil abonelik Google Play üzerinden ayrı olarak devam ettirilir. Mobil saha taraması için Android cihazınızda dahili <strong>Manyetometre (Pusula) sensörü</strong> bulunması gerekir. PC yazılımı resmi Microsoft Store altyapısı üzerinden otomatik güncellenir. <u>Mesafeli Sözleşmeler Yönetmeliği uyarınca anında ifa edilen dijital yazılım lisanslarında cayma hakkı, ücret iadesi veya başka bir bilgisayara lisans aktarımı kesinlikle mümkün değildir.</u> Tüm satın alım ve kurulumlar <a href='#terms' class='inline-terms-link'>Resmi Lisans ve Yayın Kurallarına</a> tabidir.",
         feat_badge: "MOBİL + MASAÜSTÜ ENTEGRASYON",
         feat_title: "MagPro V4 Sistem Modülleri",
         feat_desc: "Sahada telefonla veri toplayın, bilgisayarda 3D/4D ve uydu topografya motorlarıyla derinlemesine analiz edin.",
@@ -1508,12 +1596,12 @@
         mob_li3: "<strong>Paralel & Zigzag Tarama + GPS:</strong> 2D/3D ısı haritası ve Google Earth koordinat kaydı oluşturur.",
         mob_li4: "<strong>Canlı Bluetooth / Wi-Fi Aktarımı:</strong> Saha verilerini gerçek zamanlı olarak MagPro PC yazılımına gönderir.",
         ar_note: "<strong>AR Fotoğraf-Izgara Uyumluluğu:</strong> Yeni AR kamera ızgarası <strong>Google Play AR Hizmetleri (ARCore)</strong> destekli cihazlarda çalışır. Telefonunuzda ARCore yoksa dahi Standart Izgara Tarama, Canlı Osiloskop ve PC veri aktarımı tüm Android cihazlarda sorunsuz çalışır.",
-        pc_title: "💻 MagPro PC V4 (Windows 10/11 64-Bit)",
+        pc_title: "💻 MagPro PC V4 PRO VIP (Windows 10/11 64-Bit)",
         pc_li1: "<strong>3D İzoyüzey & 4D Hacimsel Kesit:</strong> Oda, mahzen, tünel ve metal hedefleri katmanlı olarak modeller.",
         pc_li2: "<strong>3D Uydu Topografya & DEM İstasyonu (PRO):</strong> Sahaya çıkmadan koordinatla parsel kotu, 25m mikro odak ve çoklu oda AI ön keşfi yapar.",
         pc_li3: "<strong>GPR B-Scan Radargram & KML:</strong> Yürüyüş hattı kesitlerini çıkarır ve Google Earth üzerine doğrudan bindirir.",
         pc_li4: "<strong>Yapay Zeka Destekli Analiz Raporu:</strong> Anomali derinliği ve toprak mineralizasyon kalibrasyonu sunar.",
-        pc_note: "<strong>Ömür Boyu PC Lisans Avantajı:</strong> Ömür Boyu MagPro PC paketlerinden birini alan kullanıcılara Android uygulaması için <strong>Ömür Boyu Google Play Aktivasyon Kodu</strong> e-posta ile ücretsiz hediye edilir.",
+        pc_note: "<strong>İlk Ay Hediye & Zahmetsiz Yenileme:</strong> İlk kez PRO VIP Aylık PC aboneliği alanlara <strong>1 Aylık Android Google Play Kodu</strong> ücretsiz hediye edilir. Sonraki aylarda aynı 12 haneli ID ile yenileme yaptığınızda <strong>yeni şifre girmeden</strong> mevcut kurulumunuz otomatik +30 gün uzar.",
         cmp_badge: "TEKNOLOJİ KARŞILAŞTIRMASI",
         cmp_title: "Geleneksel Gradyometreler vs. MagPro V4",
         cmp_h1: "Özellik / Kriter",
@@ -1524,7 +1612,7 @@
         cmp_r1_c3: "Harici sensör gerektirmez; telefonunuzla sıfır yük ve hız.",
         cmp_r2_c1: "Maliyet & Bakım",
         cmp_r2_c2: "On binlerce dolar maliyet, gümrük ve arıza riski.",
-        cmp_r2_c3: "Tek seferlik ömür boyu yazılım lisansı, sıfır donanım arızası.",
+        cmp_r2_c3: "Esnek aylık abonelik modeli, sıfır donanım arızası ve bakım maliyeti.",
         cmp_r3_c1: "Görüntüleme & Analiz",
         cmp_r3_c2: "Ham sayısal değerler veya basit 2D renk geçişleri.",
         cmp_r3_c3: "3D İzoyüzey, 4D WebGL kesit, GPR B-Scan ve 3D Uydu DEM.",
@@ -1540,8 +1628,8 @@
         faq_a2: "Kırmızı (Pozitif Anomali), zeminin doğal manyetik alanından yüksek değerleri (demir içeren metaller, fırın/ocak kalıntıları, pişmiş tuğla yapılar) gösterir. Mavi/Turkuaz (Negatif Anomali) ise normal zeminden düşük manyetik değerleri, yani oda, mahzen, mezar, tünel gibi yeraltı boşluklarını veya kireç taşı/mermer yapıları temsil eder.",
         faq_q3: "Manyetometre altın tespit edebilir mi?",
         faq_a3: "Manyetometre aktif sinyal gönderen klasik bir metal dedektörü değildir; toprağın doğal manyetik alan sapmalarını ölçer. Altın, gümüş ve bakır diamanyetik maddeler olduğu için doğrudan metal olarak tespit edilemez; ancak kapalı bir oda, mahzen veya ferromanyetik bir muhafaza içerisindeyse yapısal anomali üzerinden dolaylı olarak tespit edilebilir.",
-        faq_q4: "PC lisans anahtarı nasıl üretilir, iade veya başka bilgisayara devir yapılır mı?",
-        faq_a4: "MagPro PC lisans anahtarları kurulum yaptığınız bilgisayarın 12 haneli Donanım Kimliğine (Hardware ID) özel olarak kalıcı şekilde üretilir. Bu nedenle satın almadan önce programı Microsoft Store üzerinden ücretsiz indirip kurmanız önerilir; anahtar teslim edildikten sonra ücret iadesi veya başka bilgisayara devir yapılmamaktadır.",
+        faq_q4: "Aylık PC aboneliği nasıl yenilenir, iade veya başka bilgisayara devir yapılır mı?",
+        faq_a4: "MagPro V4 PRO VIP aylık lisansı bilgisayarınızın 12 haneli Donanım Kimliğine (Hardware ID) özel olarak 30 günlük tanımlanır. Süreniz dolduğunda Shopier'den aynı 12 haneli ID ile yeniden sipariş verdiğinizde yeni şifre girmenize gerek kalmadan mevcut kurulumunuz otomatik olarak +30 gün uzatılır. Anahtar teslim edildikten sonra ücret iadesi veya başka bilgisayara devir yapılmamaktadır.",
         terms_badge: "⚖️ RESMİ LİSANS PROTOKOLÜ",
         terms_title: "Kullanım Koşulları & Kamuya Açık Yayın Yasağı",
         terms_sub: "MagPro Mobil ve PC yazılım lisanslarının kullanım sınırları ve iptal protokolü.",
@@ -1552,60 +1640,66 @@
         terms_accept_note: "🔒 MagPro Mobil veya PC yazılımını kuran, satın alan veya aktive eden her kullanıcı bu lisans ve yayın kurallarını peşinen kabul etmiş sayılır."
       },
       en: {
-        nav_buy: "🛒 Download & Buy",
+        nav_buy: "🛒 Download & Subscribe",
         nav_features: "Features & V4",
         nav_manuals: "Manuals",
         nav_faq: "FAQ",
         nav_terms: "License Terms",
         nav_contact: "Contact",
-        hero_badge: "Official Release V4.0.35 • Verified & Secure",
+        hero_badge: "Official Release V4.0.35 • Monthly Subscription Only",
         hero_title: "MagPro <span>V4</span> 3D/4D Geophysical Imaging Ecosystem",
         hero_sub: "High-precision magnetic anomaly, subsurface void, tunnel, and 3D satellite topography analysis using your smartphone and Windows PC—with zero external sensors or cables.",
-        hero_btn_buy: "🛒 Download Center & License Packages",
+        hero_btn_buy: "🛒 Download Center & Monthly Plans",
         hero_btn_ms: "🪟 Microsoft Store (Windows)",
         warn_text: "<strong>IMPORTANT WARNING:</strong> Our training videos are on our official YouTube channel. Please <strong>do not make any purchase or download</strong> without watching the videos and verifying system operation and device compatibility. Also download and review the User Manuals below.",
         yt_sub: "Field Validation, 3D Analysis & Tutorial Videos",
         yt_btn: "WATCH VIDEOS ON YOUTUBE",
-        dl_sec_title: "Official V4 Download Center & License Packages",
-        dl_sec_sub: "First install the app via Microsoft Store, copy your 12-digit Hardware ID, and activate your lifetime license.",
+        dl_sec_title: "Official V4 Download Center & Monthly Plans",
+        dl_sec_sub: "Only our monthly (30-day) subscription model is available. Install the app, copy your 12-digit Hardware ID, and get started right away.",
         refund_title: "DIGITAL LICENSE & STRICT NO-REFUND POLICY",
-        refund_text: "<strong>Strict No-Refund & Non-Transferable Policy:</strong> Since digital license keys are permanently generated for your specific 12-digit Hardware ID, <u>all sales are final and strictly non-refundable or non-transferable once the key is issued</u>. You can download and install the app for free from Microsoft Store before purchasing a license.",
+        refund_text: "<strong>Strict No-Refund & Non-Transferable Policy:</strong> Since digital license keys are generated specifically for your 12-digit Hardware ID, <u>all sales are final and strictly non-refundable or non-transferable once the key is issued</u>. You can download and install the app for free from Microsoft Store before subscribing.",
         step1_box_title: "💾 STEP 1: MAGPRO V4 PC & MOBILE APP DOWNLOADS",
         step1_box_desc: "Download and install the bilingual (<strong>TR / EN</strong>) Windows PC app directly from the official <strong>Microsoft Store</strong>, then copy your <strong>12-digit Hardware ID</strong> from the startup screen.",
         btn_ms_main: "🪟 DOWNLOAD FROM MICROSOFT STORE (TR / EN)",
         btn_ms_sub: "OFFICIAL WINDOWS APP • VERIFIED & SIGNED INSTALLER",
         btn_gp_main: "📱 GOOGLE PLAY STORE MOBILE APP",
         btn_gp_sub: "DOWNLOAD ANDROID APP (MAGPRO SCAN & MAP)",
-        steps_head: "⚙️ HOW IT WORKS (3 EASY STEPS)",
+        steps_head: "⚙️ AUTOMATED DELIVERY & RENEWAL (3 EASY STEPS)",
         st1_title: "Install from Microsoft Store",
         st1_desc: "Download and install MagPro V4 on your Windows PC via the official Microsoft Store button above.",
         st2_title: "Copy 12-Digit Hardware ID",
         st2_desc: "Copy your unique 12-digit Hardware ID displayed on the security lock screen at startup.",
-        st3_title: "Purchase & Instant Delivery",
-        st3_desc: "Paste your 12-digit ID into the Order Note at checkout; receive your key instantly via email.",
-        std_tag: "STANDARD EDITION",
-        std_sub: "Professional 3D Subsurface Sensor Analysis",
-        std_f1: "✅ Real-Time Bluetooth LE & Wi-Fi Data Streaming",
-        std_f2: "✅ 2D Heatmap, Live GPR B-Scan & 3D Isosurface",
-        std_f3: "✅ Advanced Signal Filtering & Depth Estimation",
-        std_f4: "✅ AI Field Report & Lifetime Single-PC License",
-        std_f5: "❌ 3D Satellite DEM Topography Module",
-        std_f6: "❌ Satellite Multi-Chamber & Tomb Detection",
-        std_btn_main: "📦 BUY STANDARD LICENSE",
-        std_btn_sub: "INSTANT AUTOMATED EMAIL DELIVERY (SHOPIER)",
-        vip_ribbon: "MOST POPULAR",
-        pro_tag: "PRO VIP • FULL EDITION",
-        pro_sub: "3D Satellite DEM + AI Multi-Chamber Analysis",
-        pro_f1: "✅ <strong>Includes All Standard Edition Features</strong>",
-        pro_f2: "✅ <strong>3D Satellite DEM Topography & Pre-Survey Station (Unlocked)</strong>",
-        pro_f3: "✅ <strong>AI Multi-Chamber, Partition Wall & Dromos Detection (Unlocked)</strong>",
-        pro_f4: "✅ Priority Technical Support & Lifetime Single-PC License",
-        pro_f5: "✅ 24/7 Automated Instant Email License Delivery",
-        pro_btn_main: "🛰️ BUY PRO VIP LICENSE",
-        pro_btn_sub: "SATELLITE DEM + AI ANALYSIS (SHOPIER)",
-        card_no_refund: "🔒 Digital License: Strictly Non-Refundable",
+        st3_title: "Subscribe & Auto-Extend",
+        st3_desc: "Paste your 12-digit ID into the Order Note. Receive your key on first order; renewals automatically extend +30 days with no new key entry.",
+        monthly_only_banner: "📅 <span>MONTHLY SUBSCRIPTION MODEL ONLY:</span> Lifetime or one-time licenses are no longer offered. Subscribe only for the months you need.",
+        mob_plan_tag: "ANDROID MOBILE • MONTHLY",
+        mob_price_main: "$33",
+        per_month: "/ Month (30 Days)",
+        mob_price_alt: "🇹🇷 Turkey / Türkiye: 1,700 TRY / Month",
+        mob_plan_sub: "Professional 3D/2D Field Scanning on Your Phone",
+        mob_f1: "✅ Live Waterfall (GPR) & 3D/2D Grid Field Scanning",
+        mob_f2: "✅ ARCore Photo-Grid Mode & Precision Timed Logger",
+        mob_f3: "✅ GPS Coordinate Logging & Google Earth (KML) Export",
+        mob_f4: "✅ Real-Time Bluetooth LE & Wi-Fi PC Streaming",
+        mob_f5: "✅ Easy Monthly Management via Google Play Store",
+        mob_btn_main: "📱 SUBSCRIBE ON GOOGLE PLAY",
+        mob_btn_sub: "MONTHLY SUBSCRIPTION ($33 / 1,700 TRY)",
+        mob_card_note: "🔒 Google Play Subscription: Cancel Anytime",
+        vip_ribbon: "FULL EDITION • PRO VIP",
+        pro_tag: "WINDOWS PC PRO VIP • MONTHLY",
+        pro_price_main: "7,000 TRY",
+        pro_price_alt: "🔄 No New Key on Renewal • Automatic +30-Day Extension",
+        pro_sub: "3D Satellite DEM + AI Multi-Chamber Analysis + All PC Modules",
+        pro_f1: "✅ <strong>3D Satellite DEM Topography & Pre-Survey Station (Unlocked)</strong>",
+        pro_f2: "✅ <strong>AI Multi-Chamber, Partition Wall & Target Reporting (Unlocked)</strong>",
+        pro_f3: "✅ 3D Isosurface, 4D Slices, GPR B-Scan & Live PC Streaming",
+        pro_f4: "✅ 24/7 Automated Instant Email Delivery & Priority Support",
+        pro_gift_pill: "🎁 <strong>FIRST-TIME BONUS:</strong> First-time PC PRO VIP subscribers receive a <strong>FREE 1-Month Android Mobile App Code ($33 value)</strong> via email! <em>(Subsequent mobile months are managed separately via Google Play.)</em>",
+        pro_btn_main: "🛰️ GET / RENEW PRO VIP MONTHLY (7,000 TRY)",
+        pro_btn_sub: "30-DAY FULL ACCESS • INSTANT DELIVERY (SHOPIER)",
+        card_no_refund: "🔒 Digital License: Strictly Non-Refundable & Non-Transferable",
         eco_title: "ECOSYSTEM, HARDWARE & REFUND TERMS",
-        eco_text: "<em>MagPro Scan & Map</em> Android app is available on Google Play Store (a complimentary promo code is emailed with your PC license purchase). Field scanning requires an Android device with a built-in <strong>Magnetometer (Compass) sensor</strong>. The Windows PC software updates seamlessly via Microsoft Store. <u>In accordance with digital goods regulations, instant-delivery hardware-bound software licenses are strictly non-refundable, non-returnable, and non-transferable to another PC.</u> All purchases and installations are subject to the <a href='#terms' class='inline-terms-link'>Official License & Broadcast Terms</a>.",
+        eco_text: "<em>MagPro Scan & Map</em> Android app is available on Google Play Store as a monthly subscription ($33 / 1,700 TRY). <strong>First-time PC PRO VIP monthly subscribers receive a complimentary 1-month mobile promo code via email</strong>; subsequent mobile renewals are managed separately via Google Play. Field scanning requires an Android device with a built-in <strong>Magnetometer (Compass) sensor</strong>. The Windows PC software updates seamlessly via Microsoft Store. <u>In accordance with digital goods regulations, instant-delivery hardware-bound software licenses are strictly non-refundable, non-returnable, and non-transferable to another PC.</u> All purchases and installations are subject to the <a href='#terms' class='inline-terms-link'>Official License & Broadcast Terms</a>.",
         feat_badge: "MOBILE + DESKTOP INTEGRATION",
         feat_title: "MagPro V4 System Modules",
         feat_desc: "Collect field data with your smartphone and run deep 3D/4D and satellite topography analysis on your Windows PC.",
@@ -1615,12 +1709,12 @@
         mob_li3: "<strong>Parallel & Zigzag Grid + GPS:</strong> Generates 2D/3D heatmaps with Google Earth coordinate logging.",
         mob_li4: "<strong>Live Bluetooth / Wi-Fi Telemetry:</strong> Streams field readings in real time to MagPro PC.",
         ar_note: "<strong>AR Photo-Grid Compatibility:</strong> The new AR camera grid requires Android devices with official <strong>Google Play Services for AR (ARCore)</strong> support. If your device does not support ARCore, Standard Survey Grid, Live Oscilloscope, and PC streaming still work seamlessly on all Android phones.",
-        pc_title: "💻 MagPro PC V4 (Windows 10/11 64-Bit)",
+        pc_title: "💻 MagPro PC V4 PRO VIP (Windows 10/11 64-Bit)",
         pc_li1: "<strong>3D Isosurface & 4D Volumetric Sections:</strong> Models chambers, cellars, tunnels, and metallic targets in 3D layers.",
         pc_li2: "<strong>3D Satellite Topography & DEM Station (PRO):</strong> Coordinate-based elevation modeling, 25m micro-focus, and multi-room AI pre-survey before going to the field.",
         pc_li3: "<strong>GPR B-Scan Radargram & KML:</strong> Generates walking-line cross-sections and overlays directly onto Google Earth.",
         pc_li4: "<strong>AI-Assisted Subsurface Report:</strong> Provides estimated depth calibrated to soil mineralization.",
-        pc_note: "<strong>Lifetime PC Bonus:</strong> Customers purchasing any Lifetime MagPro PC edition receive a complimentary <strong>Lifetime Google Play Promo Code</strong> via email for the Android mobile app.",
+        pc_note: "<strong>First-Month Gift & Seamless Renewal:</strong> First-time PRO VIP Monthly PC subscribers get a complimentary <strong>1-Month Android Google Play Code</strong>. On subsequent monthly renewals with the same 12-digit ID, your license extends automatically by +30 days with <strong>no new key entry</strong>.",
         cmp_badge: "TECHNOLOGY COMPARISON",
         cmp_title: "Traditional Gradiometers vs. MagPro V4",
         cmp_h1: "Feature / Criterion",
@@ -1631,7 +1725,7 @@
         cmp_r1_c3: "Zero external sensors; fast, lightweight scanning with your phone.",
         cmp_r2_c1: "Cost & Maintenance",
         cmp_r2_c2: "Tens of thousands of dollars, customs duties, hardware failure risk.",
-        cmp_r2_c3: "One-time lifetime software license with zero sensor wear.",
+        cmp_r2_c3: "Flexible monthly subscription model with zero sensor wear or repair costs.",
         cmp_r3_c1: "Visualization & Analysis",
         cmp_r3_c2: "Raw numerical readings or basic 2D color gradients.",
         cmp_r3_c3: "True 3D Isosurface, 4D WebGL slices, GPR B-Scan & 3D Satellite DEM.",
@@ -1647,8 +1741,8 @@
         faq_a2: "Red (Positive Anomaly) indicates magnetic field values higher than background soil (ferrous iron metals, ancient kilns, hearths, baked brick structures). Blue/Cyan (Negative Anomaly) indicates lower magnetic intensity, representing subsurface voids such as chambers, cellars, tombs, tunnels, or limestone/marble structures.",
         faq_q3: "Can a magnetometer detect gold?",
         faq_a3: "A magnetometer is not an active-signal metal detector; it passively measures natural magnetic field deviations. Gold, silver, and copper are diamagnetic and cannot be detected directly as bare metal, though they can be detected indirectly if housed inside an iron container or underground chamber.",
-        faq_q4: "How are PC license keys generated, and are refunds or transfers available?",
-        faq_a4: "MagPro PC license keys are permanently bound to your computer's 12-digit Hardware ID. Please download and install the software for free from Microsoft Store before purchasing; once a key is issued, refunds or transfers to another PC are not possible.",
+        faq_q4: "How does monthly PC renewal work, and are refunds or transfers available?",
+        faq_a4: "MagPro V4 PRO VIP monthly licenses are bound to your computer's 12-digit Hardware ID for 30 days. When renewing via Shopier using the same 12-digit ID, your existing installation is automatically extended by +30 days with no new key entry needed. Once a license is issued, refunds or transfers to another PC are not possible.",
         terms_badge: "⚖️ OFFICIAL LICENSE PROTOCOL",
         terms_title: "Terms of Use & Public Broadcast Prohibition",
         terms_sub: "Usage boundaries and revocation policy for MagPro Mobile and PC software licenses.",
@@ -1659,60 +1753,66 @@
         terms_accept_note: "🔒 By installing, purchasing, or activating MagPro Mobile or PC software, the user unconditionally agrees to these license and broadcast terms."
       },
       ar: {
-        nav_buy: "🛒 التحميل والشراء",
+        nav_buy: "🛒 التحميل والاشتراك",
         nav_features: "المميزات و V4",
         nav_manuals: "أدلة الاستخدام",
         nav_faq: "الأسئلة الشائعة",
         nav_terms: "شروط الترخيص",
         nav_contact: "تواصل معنا",
-        hero_badge: "الإصدار الرسمي V4.0.35 • موثق وآمن",
+        hero_badge: "الإصدار الرسمي V4.0.35 • نظام الاشتراك الشهري فقط",
         hero_title: "نظام <span>MagPro V4</span> للتصوير الجيوفيزيائي ثلاثي ورباعي الأبعاد",
         hero_sub: "تحليل عالي الدقة للشذوذ المغناطيسي والفراغات والأنفاق والتضاريس الفضائية ثلاثية الأبعاد باستخدام هاتفك الذكي وكمبيوتر ويندوز — بدون أي أجهزة خارجية أو أسلاك.",
-        hero_btn_buy: "🛒 مركز التحميل وباقات الترخيص",
+        hero_btn_buy: "🛒 مركز التحميل والاشتراك الشهري",
         hero_btn_ms: "🪟 متجر مايكروسوفت (Windows)",
         warn_text: "<strong>تنبيه هام:</strong> فيديوهات الشرح متوفرة على قناتنا الرسمية في يوتيوب. يرجى <strong>عدم القيام بأي عملية شراء أو تحميل</strong> قبل مشاهدة الفيديوهات وفهم طريقة عمل النظام وتوافق جهازك، وكذلك تحميل ومراجعة أدلة الاستخدام أدناه.",
         yt_sub: "اختبارات ميدانية وشروحات التحليل ثلاثي الأبعاد",
         yt_btn: "شاهد الفيديوهات على يوتيوب",
-        dl_sec_title: "مركز التحميل الرسمي وباقات الترخيص V4",
-        dl_sec_sub: "قم أولاً بتثبيت البرنامج من متجر مايكروسوفت، وانسخ رقم الكمبيوتر المكون من 12 خانة، ثم فعّل ترخيصك مدى الحياة.",
+        dl_sec_title: "مركز التحميل الرسمي وباقات الاشتراك الشهري V4",
+        dl_sec_sub: "يتوفر لدينا نظام الاشتراك الشهري (30 يوماً) فقط. قم بتثبيت البرنامج وانسخ رقم الكمبيوتر المكون من 12 خانة وابدأ فوراً.",
         refund_title: "سياسة الترخيص الرقمي وعدم الاسترجاع",
-        refund_text: "<strong>لا يوجد استرجاع أو نقل ترخيص:</strong> نظراً لأن مفاتيح الترخيص الرقمية يتم توليدها بشكل دائم ومخصص لرقم جهازك المكون من 12 خانة (Hardware ID)، فإن <u>جميع المبيعات نهائية ولا يمكن استرداد قيمتها أو إلغاؤها أو نقلها إلى كمبيوتر آخر بعد إصدار المفتاح</u>. يمكنك تحميل وتثبيت البرنامج مجاناً من متجر مايكروسوفت قبل الشراء.",
+        refund_text: "<strong>لا يوجد استرجاع أو نقل ترخيص:</strong> نظراً لأن مفاتيح الترخيص الرقمية يتم توليدها بشكل مخصص لرقم جهازك المكون من 12 خانة (Hardware ID)، فإن <u>جميع المبيعات نهائية ولا يمكن استرداد قيمتها أو إلغاؤها أو نقلها إلى كمبيوتر آخر بعد إصدار المفتاح</u>. يمكنك تحميل وتثبيت البرنامج مجاناً من متجر مايكروسوفت قبل الاشتراك.",
         step1_box_title: "💾 الخطوة 1: تحميل برنامج الكمبيوتر وتطبيق الهاتف",
         step1_box_desc: "قم بتحميل وتثبيت برنامج الكمبيوتر ثنائي اللغة (<strong>TR / EN</strong>) مباشرة من <strong>متجر مايكروسوفت الرسمي</strong>، ثم انسخ <strong>رقم الكمبيوتر المكون من 12 خانة (Hardware ID)</strong> من شاشة البداية.",
         btn_ms_main: "🪟 التحميل من متجر مايكروسوفت (TR / EN)",
         btn_ms_sub: "تطبيق ويندوز الرسمي • نسخة موثقة وموقعة رقمياً",
         btn_gp_main: "📱 تطبيق الأندرويد على Google Play",
         btn_gp_sub: "تحميل تطبيق الهاتف (MAGPRO SCAN & MAP)",
-        steps_head: "⚙️ آلية التسليم الآلي للترخيص (3 خطوات سهلة)",
+        steps_head: "⚙️ آلية التسليم والتجديد التلقائي (3 خطوات سهلة)",
         st1_title: "التثبيت من متجر مايكروسوفت",
         st1_desc: "حمّل وثبّت برنامج MagPro V4 على كمبيوتر ويندوز عبر زر متجر مايكروسوفت أعلاه.",
         st2_title: "انسخ الرقم المكون من 12 خانة",
         st2_desc: "انسخ رقم تعريف الجهاز المكون من 12 خانة الظاهر في شاشة الحماية عند تشغيل البرنامج.",
-        st3_title: "اشترِ واستلم فوراً",
-        st3_desc: "ضع الرقم المكون من 12 خانة في ملاحظات الطلب ليصلك مفتاح التفعيل فوراً عبر البريد الإلكتروني.",
-        std_tag: "النسخة القياسية",
-        std_sub: "تحليل احترافي ثلاثي الأبعاد لبيانات الحساسات",
-        std_f1: "✅ بث مباشر للبيانات عبر Bluetooth LE و Wi-Fi",
-        std_f2: "✅ خرائط حرارية 2D ورادار GPR B-Scan ونمذجة 3D Isosurface",
-        std_f3: "✅ فلترة متقدمة للإشارة وتقدير العمق",
-        std_f4: "✅ تقرير ميداني بالذكاء الاصطناعي (AI) وترخيص كمبيوتر مدى الحياة",
-        std_f5: "❌ وحدة تضاريس الأقمار الصناعية 3D Satellite DEM",
-        std_f6: "❌ الكشف عن الغرف المتعددة والمقابر عبر الأقمار الصناعية",
-        std_btn_main: "📦 شراء النسخة القياسية",
-        std_btn_sub: "تسليم فوري وتلقائي عبر البريد الإلكتروني (SHOPIER)",
-        vip_ribbon: "الأكثر طلباً",
-        pro_tag: "نسخة PRO VIP • الكاملة",
-        pro_sub: "تضاريس الأقمار الصناعية 3D DEM + تحليل AI للغرف المتعددة",
-        pro_f1: "✅ <strong>يشمل جميع مميزات النسخة القياسية</strong>",
-        pro_f2: "✅ <strong>وحدة تضاريس الأقمار الصناعية 3D DEM والمسح المسبق (مفتوحة)</strong>",
-        pro_f3: "✅ <strong>تشخيص الغرف المتعددة والأهداف بالذكاء الاصطناعي AI (مفتوحة)</strong>",
-        pro_f4: "✅ دعم فني ذو أولوية وترخيص كمبيوتر مدى الحياة",
-        pro_f5: "✅ تسليم فوري وتلقائي عبر البريد الإلكتروني على مدار الساعة (7/24)",
-        pro_btn_main: "🛰️ شراء باقة PRO VIP",
-        pro_btn_sub: "تضاريس 3D DEM + تحليل AI (SHOPIER)",
-        card_no_refund: "🔒 ترخيص رقمي: لا يوجد استرجاع أو استبدال",
+        st3_title: "اشترك وجدد تلقائياً",
+        st3_desc: "ضع الرقم في ملاحظات الطلب؛ يصلك المفتاح عند أول شراء، وفي التجديد يتمدد ترخيصك تلقائياً +30 يوماً دون إدخال مفتاح جديد.",
+        monthly_only_banner: "📅 <span>يتوفر نظام الاشتراك الشهري فقط:</span> لا تتوفر تراخيص مدى الحياة أو الشراء لمرة واحدة. استخدم النظام للأشهر التي تحتاجها فقط.",
+        mob_plan_tag: "تطبيق الأندرويد • شهري",
+        mob_price_main: "$33",
+        per_month: "/ شهرياً (30 يوماً)",
+        mob_price_alt: "🇹🇷 تركيا / Turkey: 1,700 ليرة تركية / شهرياً",
+        mob_plan_sub: "مسح ميداني احترافي 3D/2D باستخدام هاتفك",
+        mob_f1: "✅ المسح المباشر (GPR Waterfall) والمسح الشبكي 3D/2D",
+        mob_f2: "✅ وضع شبكة الواقع المعزز ARCore والمسجل الزمني الدقيق",
+        mob_f3: "✅ تسجيل إحداثيات GPS والتصدير إلى Google Earth (KML)",
+        mob_f4: "✅ بث مباشر فوري إلى الكمبيوتر عبر Bluetooth LE و Wi-Fi",
+        mob_f5: "✅ إدارة سهلة للاشتراك الشهري عبر Google Play Store",
+        mob_btn_main: "📱 اشترك عبر GOOGLE PLAY",
+        mob_btn_sub: "اشتراك شهري تلقائي ($33 / 1,700 TL)",
+        mob_card_note: "🔒 اشتراك Google Play: يمكن الإلغاء في أي وقت",
+        vip_ribbon: "النسخة الكاملة • PRO VIP",
+        pro_tag: "كمبيوتر ويندوز PRO VIP • شهري",
+        pro_price_main: "7,000 TL",
+        pro_price_alt: "🔄 بدون مفتاح جديد عند التجديد • تمديد تلقائي +30 يوماً",
+        pro_sub: "تضاريس الأقمار الصناعية 3D DEM + تحليل AI للغرف المتعددة + كافة وحدات الكمبيوتر",
+        pro_f1: "✅ <strong>وحدة تضاريس الأقمار الصناعية 3D DEM والمسح المسبق (مفتوحة)</strong>",
+        pro_f2: "✅ <strong>تشخيص الغرف المتعددة والأهداف بالذكاء الاصطناعي AI (مفتوحة)</strong>",
+        pro_f3: "✅ نمذجة 3D Isosurface ومقاطع 4D ورادار GPR B-Scan والبث المباشر",
+        pro_f4: "✅ تسليم فوري وتلقائي عبر البريد الإلكتروني (7/24) ودعم فني ذو أولوية",
+        pro_gift_pill: "🎁 <strong>هدية أول اشتراك:</strong> يحصل المشتركون لأول مرة في باقة PC PRO VIP على <strong>كود مجاني لمدة شهر لتطبيق الأندرويد (بقيمة 33$)</strong> عبر البريد الإلكتروني! <em>(في الأشهر التالية يُدار اشتراك الهاتف بشكل مستقل عبر Google Play.)</em>",
+        pro_btn_main: "🛰️ اشترك / جدد باقة PRO VIP شهرياً (7,000 TL)",
+        pro_btn_sub: "صلاحية كاملة 30 يوماً • تسليم تلقائي (SHOPIER)",
+        card_no_refund: "🔒 ترخيص رقمي: لا يوجد استرجاع أو نقل لجهاز آخر",
         eco_title: "شروط النظام والأجهزة والاسترجاع",
-        eco_text: "تطبيق <em>MagPro Scan & Map</em> للأندرويد متوفر عبر Google Play Store (يتم إرسال كود تفعيل هدية لتطبيق الهاتف عبر البريد الإلكتروني عند شراء ترخيص الكمبيوتر). يتطلب المسح الميداني هاتف أندرويد يحتوي على <strong>حساس بوصلة ومغناطيسية (Magnetometer)</strong> مدمج. يتم تحديث برنامج الكمبيوتر تلقائياً عبر متجر مايكروسوفت الرسمي. <u>وفقاً للوائح المنتجات الرقمية، لا يمكن الاسترجاع أو الإلغاء أو نقل الترخيص إلى كمبيوتر آخر بعد تسليم المفتاح.</u> تخضع جميع عمليات الشراء والتثبيت لـ <a href='#terms' class='inline-terms-link'>شروط الترخيص وقواعد البث الرسمية</a>.",
+        eco_text: "تطبيق <em>MagPro Scan & Map</em> للأندرويد متوفر عبر Google Play Store بنظام الاشتراك الشهري ($33 / 1,700 TL). <strong>يحصل المشتركون لأول مرة في باقة PC PRO VIP الشهرية على كود تفعيل مجاني لشهر واحد لتطبيق الهاتف عبر البريد الإلكتروني</strong>، وفي الأشهر التالية يُدار اشتراك الهاتف بشكل مستقل عبر Google Play. يتطلب المسح الميداني هاتف أندرويد يحتوي على <strong>حساس بوصلة ومغناطيسية (Magnetometer)</strong> مدمج. يتم تحديث برنامج الكمبيوتر تلقائياً عبر متجر مايكروسوفت الرسمي. <u>وفقاً للوائح المنتجات الرقمية، لا يمكن الاسترجاع أو الإلغاء أو نقل الترخيص إلى كمبيوتر آخر بعد تسليم المفتاح.</u> تخضع جميع عمليات الشراء والتثبيت لـ <a href='#terms' class='inline-terms-link'>شروط الترخيص وقواعد البث الرسمية</a>.",
         feat_badge: "تكامل الهاتف + الكمبيوتر",
         feat_title: "وحدات نظام MagPro V4",
         feat_desc: "اجمع البيانات الميدانية بهاتفك وقم بإجراء تحليل معمق ثلاثي/رباعي الأبعاد وتضاريس فضائية على كمبيوتر ويندوز.",
@@ -1722,12 +1822,12 @@
         mob_li3: "<strong>مسح متوازي وزكزاك + GPS:</strong> ينشئ خرائط حرارية 2D/3D مع تسجيل إحداثيات Google Earth.",
         mob_li4: "<strong>بث مباشر عبر Bluetooth / Wi-Fi:</strong> يرسل القراءات الميدانية لحظياً إلى برنامج MagPro PC.",
         ar_note: "<strong>توافق شبكة الواقع المعزز AR:</strong> تعمل شبكة الكاميرا AR على هواتف أندرويد الداعمة لخدمة <strong>Google Play Services for AR (ARCore)</strong>. حتى لو لم يدعم هاتفك ARCore، فإن المسح الشبكي القياسي وراسم الإشارة والبث للكمبيوتر تعمل بسلاسة على جميع أجهزة أندرويد.",
-        pc_title: "💻 MagPro PC V4 (Windows 10/11 64-Bit)",
+        pc_title: "💻 MagPro PC V4 PRO VIP (Windows 10/11 64-Bit)",
         pc_li1: "<strong>أسطح 3D Isosurface ومقاطع حجمية 4D:</strong> نمذجة الغرف والسراديب والأنفاق والأهداف المعدنية بطبقات واضحة.",
         pc_li2: "<strong>محطة تضاريس الأقمار الصناعية 3D DEM (PRO):</strong> استكشاف مسبق بالإحداثيات وتركيز دقيق 25 متراً وتشخيص غرف بالذكاء الاصطناعي قبل النزول للميدان.",
         pc_li3: "<strong>مقاطع GPR B-Scan وتصدير KML:</strong> استخراج مقاطع خط السير وإسقاطها مباشرة فوق خرائط Google Earth.",
         pc_li4: "<strong>تقرير تحليل بالذكاء الاصطناعي:</strong> يقدم تقديراً للعمق معاير حسب تمعدن التربة.",
-        pc_note: "<strong>ميزة ترخيص الكمبيوتر مدى الحياة:</strong> يحصل مشترو أي باقة كمبيوتر مدى الحياة على <strong>كود تفعيل Google Play مدى الحياة لتطبيق الأندرويد</strong> كهدية مجانية عبر البريد الإلكتروني.",
+        pc_note: "<strong>هدية الشهر الأول وتجديد سهل:</strong> يحصل المشتركون لأول مرة في باقة الكمبيوتر الشهرية على <strong>كود تفعيل Google Play مجاني لشهر واحد لتطبيق الأندرويد</strong>. وعند التجديد بنفس الرقم المكون من 12 خانة، يتمدد ترخيصك تلقائياً +30 يوماً <strong>دون الحاجة لإدخال مفتاح جديد</strong>.",
         cmp_badge: "مقارنة التقنية",
         cmp_title: "أجهزة الغراديومتر التقليدية مقابل MagPro V4",
         cmp_h1: "الميزة / المعيار",
@@ -1738,7 +1838,7 @@
         cmp_r1_c3: "بدون حساسات خارجية؛ مسح سريع وخفيف باستخدام هاتفك فقط.",
         cmp_r2_c1: "التكلفة والصيانة",
         cmp_r2_c2: "عشرات الآلاف من الدولارات، جمارك، ومخاطر أعطال العتاد.",
-        cmp_r2_c3: "ترخيص برمجي مدى الحياة لمرة واحدة بدون أعطال حساسات.",
+        cmp_r2_c3: "نظام اشتراك شهري مرن بدون أعطال حساسات أو تكاليف صيانة.",
         cmp_r3_c1: "التصوير والتحليل",
         cmp_r3_c2: "أرقام خام أو تدرجات لونية ثنائية الأبعاد بسيطة.",
         cmp_r3_c3: "نمذجة 3D Isosurface ومقاطع 4D WebGL و GPR B-Scan و 3D Satellite DEM.",
@@ -1754,8 +1854,8 @@
         faq_a2: "اللون الأحمر (شذوذ موجب) يشير إلى قيم مغناطيسية أعلى من التربة الطبيعية (المعادن الحديدية، الأفران والمواقد القديمة، الطوب المحروق). أما اللون الأزرق/الفيروزي (شذوذ سالب) فيمثل قيماً أقل من المعدل الطبيعي، أي الفراغات الأرضية مثل الغرف والسراديب والمقابر والأنفاق أو الهياكل الحجرية الجيرية.",
         faq_q3: "هل يستطيع الماغنيتومتر اكتشاف الذهب؟",
         faq_a3: "الماغنيتومتر ليس جهاز كشف معادن نشط يرسل إشارات؛ بل يقيس الانحرافات الطبيعية في المجال المغناطيسي للأرض. الذهب والفضة والنحاس مواد دايامغناطيسية لا تُكتشف مباشرة كمعدن مكشوف، ولكن يمكن اكتشافها بشكل غير مباشر إذا كانت داخل غرفة مغلقة أو سرداب أو صندوق حديدي.",
-        faq_q4: "كيف يتم توليد مفتاح الكمبيوتر، وهل يوجد استرجاع أو نقل لجهاز آخر؟",
-        faq_a4: "يتم توليد مفاتيح ترخيص MagPro PC بشكل دائم ومرتبط برقم تعريف الجهاز المكون من 12 خانة (Hardware ID). لذلك يُنصح بتحميل البرنامج وتثبيته مجاناً من متجر مايكروسوفت قبل الشراء؛ وبمجرد إصدار المفتاح لا يمكن الاسترجاع أو النقل إلى كمبيوتر آخر.",
+        faq_q4: "كيف يتم تجديد اشتراك الكمبيوتر الشهري، وهل يوجد استرجاع أو نقل لجهاز آخر؟",
+        faq_a4: "يتم ربط اشتراك MagPro V4 PRO VIP الشهري برقم تعريف الجهاز المكون من 12 خانة (Hardware ID) لمدة 30 يوماً. عند التجديد عبر Shopier بنفس الرقم المكون من 12 خانة، يتمدد ترخيصك تلقائياً +30 يوماً دون الحاجة لإدخال مفتاح جديد. وبمجرد إصدار المفتاح لا يمكن الاسترجاع أو النقل إلى كمبيوتر آخر.",
         terms_badge: "⚖️ بروتوكول الترخيص الرسمي",
         terms_title: "شروط الاستخدام وحظر البث العام",
         terms_sub: "حدود استخدام تراخيص MagPro للهاتف والكمبيوتر وبروتوكول الإلغاء.",
