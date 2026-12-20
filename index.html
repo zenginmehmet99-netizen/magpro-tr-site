@@ -1866,5 +1866,445 @@
       }
     })();
   </script>
+<!-- ================= MAGPRO AI ASISTAN WIDGET ================= -->
+<style>
+  .mp-ai-launcher {
+    position: fixed;
+    bottom: 76px;
+    right: 20px;
+    z-index: 1001;
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background: linear-gradient(135deg, #00FFE1 0%, #0284C7 100%);
+    color: #05080D;
+    border: 1px solid rgba(0, 255, 225, 0.7);
+    font-weight: 800;
+    font-size: 13.5px;
+    padding: 11px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 6px 22px rgba(0, 255, 225, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    font-family: inherit;
+  }
+  .mp-ai-launcher:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(0, 255, 225, 0.55);
+  }
+  .mp-ai-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #05080D;
+    box-shadow: 0 0 0 3px rgba(5, 8, 13, 0.2);
+  }
+  [dir="rtl"] .mp-ai-launcher {
+    right: auto;
+    left: 20px;
+  }
+
+  .mp-ai-panel {
+    position: fixed;
+    bottom: 132px;
+    right: 20px;
+    z-index: 1002;
+    width: min(370px, calc(100vw - 24px));
+    height: min(500px, 68vh);
+    background: #12161F;
+    border: 1.5px solid rgba(0, 255, 225, 0.45);
+    border-radius: 16px;
+    box-shadow: 0 18px 46px rgba(0, 0, 0, 0.7), 0 0 24px rgba(0, 255, 225, 0.14);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .mp-ai-panel.open {
+    display: flex;
+  }
+  [dir="rtl"] .mp-ai-panel {
+    right: auto;
+    left: 20px;
+  }
+
+  .mp-ai-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 15px;
+    background: #171D29;
+    border-bottom: 1px solid #222938;
+  }
+  .mp-ai-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .mp-ai-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    background: rgba(0, 255, 225, 0.12);
+    border: 1px solid #00FFE1;
+    color: #00FFE1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+  }
+  .mp-ai-title strong {
+    display: block;
+    font-size: 14px;
+    color: #F8FAFC;
+    line-height: 1.2;
+  }
+  .mp-ai-title span {
+    font-size: 11px;
+    color: #00FF66;
+    font-weight: 600;
+  }
+  .mp-ai-close {
+    background: transparent;
+    border: 1px solid #2A3346;
+    color: #CBD5E1;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .mp-ai-close:hover {
+    border-color: #00FFE1;
+    color: #00FFE1;
+  }
+
+  .mp-ai-messages {
+    flex: 1;
+    padding: 14px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #0A0A0A;
+  }
+  .mp-ai-msg {
+    max-width: 86%;
+    padding: 10px 13px;
+    border-radius: 12px;
+    font-size: 13.2px;
+    line-height: 1.5;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+  }
+  .mp-ai-msg.bot {
+    align-self: flex-start;
+    background: #171D29;
+    border: 1px solid #222938;
+    color: #E2E8F0;
+    border-bottom-left-radius: 4px;
+  }
+  .mp-ai-msg.user {
+    align-self: flex-end;
+    background: rgba(0, 255, 225, 0.16);
+    border: 1px solid rgba(0, 255, 225, 0.45);
+    color: #F8FAFC;
+    border-bottom-right-radius: 4px;
+  }
+  .mp-ai-msg a {
+    color: #00FFE1;
+    text-decoration: underline;
+  }
+
+  .mp-ai-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 8px 12px;
+    background: #12161F;
+    border-top: 1px solid #1E2636;
+  }
+  .mp-ai-chip {
+    background: #171D29;
+    border: 1px solid rgba(0, 255, 225, 0.3);
+    color: #CBD5E1;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 16px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .mp-ai-chip:hover {
+    border-color: #00FFE1;
+    color: #00FFE1;
+  }
+
+  .mp-ai-form {
+    display: flex;
+    gap: 8px;
+    padding: 10px 12px;
+    background: #171D29;
+    border-top: 1px solid #222938;
+  }
+  .mp-ai-input {
+    flex: 1;
+    background: #0A0A0A;
+    border: 1px solid #2A3346;
+    border-radius: 10px;
+    color: #F8FAFC;
+    padding: 10px 12px;
+    font-size: 13.5px;
+    font-family: inherit;
+    outline: none;
+  }
+  .mp-ai-input:focus {
+    border-color: #00FFE1;
+  }
+  .mp-ai-send {
+    background: #00FFE1;
+    color: #05080D;
+    border: none;
+    border-radius: 10px;
+    padding: 0 15px;
+    font-weight: 800;
+    font-size: 13px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .mp-ai-send:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  @media (max-width: 680px) {
+    .mp-ai-panel {
+      bottom: 128px;
+      right: 12px;
+      width: calc(100vw - 24px);
+    }
+    [dir="rtl"] .mp-ai-panel {
+      right: auto;
+      left: 12px;
+    }
+  }
+</style>
+
+<button class="mp-ai-launcher" id="mpAiLauncher" type="button" aria-label="MagPro AI Asistan">
+  <span class="mp-ai-dot"></span>
+  <span id="mpAiLauncherText">🤖 MagPro Asistan'a Sor</span>
+</button>
+
+<div class="mp-ai-panel" id="mpAiPanel" role="dialog" aria-label="MagPro AI Asistan">
+  <div class="mp-ai-header">
+    <div class="mp-ai-title">
+      <div class="mp-ai-avatar">🤖</div>
+      <div>
+        <strong id="mpAiHeaderTitle">MagPro V4 Asistan</strong>
+        <span id="mpAiHeaderSub">● 7/24 Yapay Zeka Destek</span>
+      </div>
+    </div>
+    <button class="mp-ai-close" id="mpAiClose" type="button" aria-label="Kapat">✕</button>
+  </div>
+
+  <div class="mp-ai-messages" id="mpAiMessages"></div>
+  <div class="mp-ai-chips" id="mpAiChips"></div>
+
+  <form class="mp-ai-form" id="mpAiForm">
+    <input class="mp-ai-input" id="mpAiInput" type="text" maxlength="500" autocomplete="off" placeholder="Sorunuzu yazın..." />
+    <button class="mp-ai-send" id="mpAiSend" type="submit">Gönder</button>
+  </form>
+</div>
+
+<script>
+(function () {
+  // 1. ADIMDA ALDIĞIN GOOGLE APPS SCRIPT /exec URL'SİNİ AŞAĞIYA YAPIŞTIR:
+  const MAGPRO_AI_ENDPOINT = "https://script.google.com/macros/s/AKfycbxyfpOilfn4JQIIN2LCs-n5FdrVq0ODb0qR2ay1s-wwpg_WVz3f-02OOPlWXW21gCWL/exec";
+
+  const aiI18n = {
+    tr: {
+      launcher: "🤖 MagPro Asistan'a Sor",
+      title: "MagPro V4 Asistan",
+      sub: "● 7/24 Yapay Zeka Destek",
+      placeholder: "Fiyat, kurulum, AR, altın vb. sorun...",
+      send: "Gönder",
+      welcome: "Merhaba! MagPro Scan & Map (Android) ve MagPro PC V4 PRO VIP hakkında merak ettiklerinizi kısaca yanıtlayabilirim.",
+      typing: "Yanıt yazılıyor...",
+      chips: [
+        "Kurulum ve abonelik nasıl?",
+        "Altın tespit eder mi?",
+        "AR her telefonda çalışır mı?",
+        "İade ve yenileme şartları"
+      ]
+    },
+    en: {
+      launcher: "🤖 Ask MagPro AI",
+      title: "MagPro V4 Assistant",
+      sub: "● 24/7 AI Support",
+      placeholder: "Ask about setup, subscription, AR...",
+      send: "Send",
+      welcome: "Hello! Ask me anything about MagPro Scan & Map (Android) and MagPro PC V4 PRO VIP.",
+      typing: "Typing...",
+      chips: [
+        "How do setup & subscription work?",
+        "Does it detect gold?",
+        "Does AR work on all phones?",
+        "Refund & renewal policy"
+      ]
+    },
+    ar: {
+      launcher: "🤖 اسأل مساعد MagPro",
+      title: "مساعد MagPro V4",
+      sub: "● دعم ذكاء اصطناعي 24/7",
+      placeholder: "اسأل عن التثبيت أو الاشتراك أو AR...",
+      send: "إرسال",
+      welcome: "مرحباً! يمكنني الإجابة باختصار عن أسئلتك حول تطبيق MagPro Scan & Map وبرنامج MagPro PC V4 PRO VIP.",
+      typing: "جاري الكتابة...",
+      chips: [
+        "كيف يعمل التثبيت والاشتراك؟",
+        "هل يكتشف الذهب؟",
+        "هل يعمل AR على كل الهواتف؟",
+        "سياسة التجديد والاسترجاع"
+      ]
+    }
+  };
+
+  const launcher = document.getElementById("mpAiLauncher");
+  const launcherText = document.getElementById("mpAiLauncherText");
+  const panel = document.getElementById("mpAiPanel");
+  const closeBtn = document.getElementById("mpAiClose");
+  const headerTitle = document.getElementById("mpAiHeaderTitle");
+  const headerSub = document.getElementById("mpAiHeaderSub");
+  const messagesEl = document.getElementById("mpAiMessages");
+  const chipsEl = document.getElementById("mpAiChips");
+  const form = document.getElementById("mpAiForm");
+  const input = document.getElementById("mpAiInput");
+  const sendBtn = document.getElementById("mpAiSend");
+
+  let chatHistory = [];
+  let initialized = false;
+
+  function getCurrentLang() {
+    const l = document.documentElement.lang || "tr";
+    return aiI18n[l] ? l : "tr";
+  }
+
+  function formatSafeText(text) {
+    const escaped = String(text)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;");
+    return escaped.replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener noreferrer">$1</a>');
+  }
+
+  function appendMsg(role, text) {
+    const div = document.createElement("div");
+    div.className = "mp-ai-msg " + (role === "user" ? "user" : "bot");
+    div.innerHTML = formatSafeText(text);
+    messagesEl.appendChild(div);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+    return div;
+  }
+
+  function applyAiLang() {
+    const dict = aiI18n[getCurrentLang()];
+    launcherText.textContent = dict.launcher;
+    headerTitle.textContent = dict.title;
+    headerSub.textContent = dict.sub;
+    input.placeholder = dict.placeholder;
+    sendBtn.textContent = dict.send;
+
+    chipsEl.innerHTML = "";
+    dict.chips.forEach(function (q) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "mp-ai-chip";
+      btn.textContent = q;
+      btn.addEventListener("click", function () {
+        sendQuestion(q);
+      });
+      chipsEl.appendChild(btn);
+    });
+
+    if (initialized && chatHistory.length === 0) {
+      messagesEl.innerHTML = "";
+      appendMsg("bot", dict.welcome);
+    }
+  }
+
+  async function sendQuestion(question) {
+    const clean = String(question || "").trim();
+    if (!clean || sendBtn.disabled) return;
+
+    const lang = getCurrentLang();
+    const dict = aiI18n[lang];
+
+    appendMsg("user", clean);
+    input.value = "";
+    sendBtn.disabled = true;
+    const typingEl = appendMsg("bot", dict.typing);
+
+    if (!MAGPRO_AI_ENDPOINT || MAGPRO_AI_ENDPOINT.includes("BURAYA_APPS_SCRIPT")) {
+      typingEl.textContent = "Kurulum uyarısı: MAGPRO_AI_ENDPOINT alanına Google Apps Script /exec bağlantısını yapıştırın.";
+      sendBtn.disabled = false;
+      return;
+    }
+
+    try {
+      const res = await fetch(MAGPRO_AI_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({
+          message: clean,
+          lang: lang,
+          history: chatHistory
+        })
+      });
+      const data = await res.json();
+      const reply = (data && data.reply) ? data.reply : "Yanıt alınamadı.";
+      typingEl.innerHTML = formatSafeText(reply);
+      chatHistory.push({ role: "user", text: clean });
+      chatHistory.push({ role: "model", text: reply });
+      if (chatHistory.length > 10) chatHistory = chatHistory.slice(-10);
+    } catch (err) {
+      typingEl.textContent = "Bağlantı hatası oluştu. Lütfen WhatsApp (+90 537 624 03 53) üzerinden ulaşın.";
+    } finally {
+      sendBtn.disabled = false;
+      messagesEl.scrollTop = messagesEl.scrollHeight;
+    }
+  }
+
+  launcher.addEventListener("click", function () {
+    panel.classList.toggle("open");
+    if (!initialized) {
+      initialized = true;
+      appendMsg("bot", aiI18n[getCurrentLang()].welcome);
+    }
+    if (panel.classList.contains("open")) {
+      input.focus();
+    }
+  });
+
+  closeBtn.addEventListener("click", function () {
+    panel.classList.remove("open");
+  });
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    sendQuestion(input.value);
+  });
+
+  // Sitenin mevcut TR/EN/AR dil degistiricisine otomatik baglan
+  const origSetLanguage = window.setLanguage;
+  if (typeof origSetLanguage === "function") {
+    window.setLanguage = function (lang) {
+      origSetLanguage(lang);
+      applyAiLang();
+    };
+  }
+
+  applyAiLang();
+})();
+</script>
+<!-- ================= /MAGPRO AI ASISTAN WIDGET ================= -->
 </body>
 </html>
